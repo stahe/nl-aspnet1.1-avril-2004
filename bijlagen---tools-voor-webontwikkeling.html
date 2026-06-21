@@ -1,0 +1,1923 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Webontwikkeling met ASP.NET 1.1">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/nl-aspnet1.1-avril-2004/bijlagen---tools-voor-webontwikkeling.html">
+      
+      
+        <link rel="prev" href="servercomponenten-asp---3.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>10. Bijlagen – Tools voor webontwikkeling - Webontwikkeling met ASP.NET 1.1</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Webontwikkeling met ASP.NET 1.1";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#10-bijlagen-tools-voor-webontwikkeling" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Webontwikkeling met ASP.NET 1.1" class="md-header__button md-logo" aria-label="Webontwikkeling met ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Webontwikkeling met ASP.NET 1.1
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              10. Bijlagen – Tools voor webontwikkeling
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/nl-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Webontwikkeling met ASP.NET 1.1" class="md-nav__button md-logo" aria-label="Webontwikkeling met ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Webontwikkeling met ASP.NET 1.1
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/nl-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WelKom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="inleiding.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-basis.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. De basis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="inleiding-tot-webontwikkeling--aspnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Inleiding tot webontwikkeling  ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-basisprincipes-van-de-ontwikkeling-aspnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De basisprincipes van de ontwikkeling ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="beheer-van-de-gebruikersinterface.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Beheer van de gebruikersinterface
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="voorbeelden.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Voorbeelden
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="servercomponenten-asp---1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Servercomponenten ASP - 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="servercomponenten-asp---2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Servercomponenten ASP - 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="servercomponenten-asp---3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Servercomponenten ASP - 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Bijlagen – Tools voor webontwikkeling
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="bijlagen---tools-voor-webontwikkeling.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Bijlagen – Tools voor webontwikkeling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#101-webservers-browsers-scripttalen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1. Webservers, browsers, scripttalen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#102-waar-vind-je-de-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2. Waar vind je de tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#103-easyphp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3. EasyPHP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.3. EasyPHP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1031-configuratie-van-de-interpreter-php" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.1. Configuratie van de interpreter PHP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1032-apache-beheer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.2. Apache-beheer
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1033-het-apache-configuratiebestand-htpdconf-htpdconf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.3. Het Apache-configuratiebestand [htpd.conf] htpd.conf
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1034-beheer-van-mysql-met-phpmyadmin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3.4. Beheer van MySQL met PhpMyAdmin
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#104-php" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.4. PHP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#105-perl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.5. PERL
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#106-vbscript-javascript-perlscript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.6. Vbscript, Javascript, Perlscript
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#107-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.7. JAVA
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#108-apache-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8. Apache-server
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.8. Apache-server">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1081-configuratie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8.1. Configuratie
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1082-link-php-apache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8.2. Link PHP - Apache
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1083-link-perl-apache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.8.3. Link PERL-APACHE
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#109-de-server-pws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9. De server PWS
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.9. De server PWS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1091-installatie-van-t" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9.1. Installatie van t
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1092-eerste-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9.2. Eerste tests
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1093-link-php-pws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.9.3. Link PHP - PWS
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1010-tomcat-java-servlets-en-jsp-paginas-java-server-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.10. Tomcat: Java-servlets en JSP-pagina’s (Java Server Pages)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.10. Tomcat: Java-servlets en JSP-pagina’s (Java Server Pages)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#10101-installatie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.10.1. Installatie
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10102-de-tomcat-webserver-startenstoppen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.10.2. De Tomcat-webserver starten/stoppen
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1011-jbuilder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.11. Jbuilder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1012-de-cassini-webserver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.12. De Cassini-webserver
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="toc67828559" name="toc67828559" class="odt-bookmark-anchor"></span>
+<span id="toc57014790" name="toc57014790" class="odt-bookmark-anchor"></span>
+<span id="toc18463275" name="toc18463275" class="odt-bookmark-anchor"></span>
+<span id="toc14772370" name="toc14772370" class="odt-bookmark-anchor"></span></p>
+<h1 id="10-bijlagen-tools-voor-webontwikkeling">10. <span style="color: #365f91">Bijlagen – Tools voor webontwikkeling</span></h1>
+<p>Hier geven we aan waar u gratis hulpmiddelen kunt vinden en hoe u deze kunt installeren voor webontwikkeling in Java, PHP, ASP en asp.net. Sommige hulpmiddelen zijn in versie gewijzigd en het is mogelijk dat de hier gegeven uitleg niet meer van toepassing is op de meest recente versies. De lezer zal zich dan moeten aanpassen... :</p>
+<ul>
+  <li>een recente <b>browser </b>die XML kan weergeven. De voorbeelden uit de cursus zijn getest met Internet Explorer 6.
+  </li>
+  <li>een recente versie van <b>JDK </b>(Java Development Kit). JDK bevat de Java 1.4-plug-in voor webbrowsers, waardoor deze Java-applets kunnen weergeven die gebruikmaken van JDK 1.4.
+  </li>
+  <li>een <b>Java-ontwikkelomgeving </b>voor het schrijven van Java-servlets. In dit geval is dat JBuilder 7.
+  </li>
+  <li><b>webservers</b>: Apache, PWS (Personal Web Server, Cassini), Tomcat.
+    <ul>
+      <li>Apache kan worden gebruikt voor de ontwikkeling van webapplicaties in PERL (Practical Extracting and Reporting Language) of PHP (Personal Home Page)
+      </li>
+      <li>PWS kan worden gebruikt voor de ontwikkeling van webapplicaties in ASP (Active Server Pages) of PHP op Windows-platforms. Cassini maakt ontwikkeling in ASP.NET mogelijk.
+      </li>
+      <li>Tomcat wordt gebruikt voor de ontwikkeling van webapplicaties met behulp van Java-servlets of JSP-pagina’s (Java Server Pages)
+      </li>
+    </ul>
+  </li>
+  <li>een <b>databasemanagementsysteem</b>: MySQL
+  </li>
+  <li><b>EasyPHP</b>: een tool die de Apache-webserver, de taal PHP en SGBD MySQL samenbrengt
+  </li>
+</ul>
+
+<p><span id="toc67828560" name="toc67828560" class="odt-bookmark-anchor"></span>
+<span id="toc57014791" name="toc57014791" class="odt-bookmark-anchor"></span>
+<span id="toc18463276" name="toc18463276" class="odt-bookmark-anchor"></span>
+<span id="toc14772371" name="toc14772371" class="odt-bookmark-anchor"></span></p>
+<h2 id="101-webservers-browsers-scripttalen">10.1. <span style="color: #4f81bd">Webservers, browsers, scripttalen</span></h2>
+<ol>
+  <li>Belangrijkste webservers 
+  </li>
+</ol>
+<ul>
+  <li>Apache (Linux, Windows)
+  </li>
+  <li>Interner Information Server IIS (NT), Personal Web Server PWS (Windows 9x), Cassini (verschillende platforms .NET)
+  </li>
+</ul>
+<ol>
+  <li>Belangrijkste browsers
+  </li>
+</ol>
+<ul>
+  <li>Internet Explorer (Windows)
+  </li>
+  <li>Netscape (Linux, Windows)
+  </li>
+  <li>Mozilla (Linux, Windows)
+  </li>
+  <li>Opera (Linux, Windows)
+  </li>
+</ul>
+<ol>
+  <li>Server-side scripttalen
+  </li>
+</ol>
+<ul>
+  <li>VBScript (IIS, PWS)
+  </li>
+  <li>JavaScript (IIS, PWS)
+  </li>
+  <li>Perl (Apache, IIS, PWS)
+  </li>
+  <li>PHP (Apache, IIS, PWS)
+  </li>
+  <li>Java (Apache, Tomcat)
+  </li>
+  <li>Talen .NET
+  </li>
+</ul>
+<ol>
+  <li>Scripttalen aan de kant van de browser
+  </li>
+</ol>
+<ul>
+  <li>VBScript (IE)
+  </li>
+  <li>JavaScript (IE, Netscape)
+  </li>
+  <li>PerlScript (IE)
+  </li>
+  <li>Java (IE, Netscape)
+  </li>
+</ul>
+
+<p><span id="toc67828561" name="toc67828561" class="odt-bookmark-anchor"></span>
+<span id="toc57014792" name="toc57014792" class="odt-bookmark-anchor"></span>
+<span id="toc18463277" name="toc18463277" class="odt-bookmark-anchor"></span>
+<span id="toc14772372" name="toc14772372" class="odt-bookmark-anchor"></span></p>
+<h2 id="102-waar-vind-je-de-tools">10.2. <span style="color: #4f81bd">Waar vind je de tools</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Netscape
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.netscape.com/ (downloadlink)</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Internet Explorer
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com/windows/ie/default.asp</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Mozilla
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.mozilla.org</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>PHP
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.php.net</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Active PERL
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.activestate.com</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Vbscript, Javascript
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://msdn.microsoft.com/scripting (volg de link naar het Windows-script)</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>JAVA
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://java.sun.com/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Apache
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.apache.org/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>PWS
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>opgenomen in NT 4.0 Option Pack voor Windows 95</b></div><div style="margin:0 0 0.5em 0"><b>opgenomen in CD voor Windows 98</b></div><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com/ntserver/nts/downloads/recommended/NT4OptPk/win95.asp</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>IIS (windows NT/2000)
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://jakarta.apache.org/tomcat/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>JBuilder
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.borland.com/jbuilder/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>EasyPHP
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.easyphp.org/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>Cassini
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.asp.net</b></div></td></tr></table>
+
+<p><span id="toc67828562" name="toc67828562" class="odt-bookmark-anchor"></span>
+<span id="toc57014793" name="toc57014793" class="odt-bookmark-anchor"></span>
+<span id="toc18463278" name="toc18463278" class="odt-bookmark-anchor"></span>
+<span id="toc14772373" name="toc14772373" class="odt-bookmark-anchor"></span></p>
+<h2 id="103-easyphp">10.3. <span style="color: #4f81bd"><strong>EasyPHP</strong></span></h2>
+<p>Deze applicatie is erg handig omdat het in één pakket het volgende combineert:</p>
+<ul>
+  <li>de Apache-webserver
+  </li>
+  <li>een PHP-interpreter
+  </li>
+  <li>de SGBD MySQL (3.23.x)
+  </li>
+  <li>een beheertool voor MySQL: PhpMyAdmin
+  </li>
+</ul>
+
+<p>De installatie-app ziet er als volgt uit:</p>
+<p><img src="images/100000000000020A0000005234161DCB.png" width="522" height="82" style="width:13.811cm;height:2.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000020A0000005234161DCB.png" /></p>
+<p>De installatie van EasyPHP verloopt probleemloos en er wordt een mappenstructuur aangemaakt in het bestandssysteem:</p>
+<p><img src="images/10000000000001B600000146978AB819.png" width="438" height="326" style="width:11.589cm;height:8.625cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B600000146978AB819.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>easyphp.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">het uitvoerbare bestand van de applicatie</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>apache
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de directorystructuur van de Apache-server</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>mysql
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de MySQL-structuur van SGBD</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>phpmyadmin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de directorystructuur van de phpMyAdmin-applicatie</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>php
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de directorystructuur van php</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>www
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de hoofdmap van de webpagina&#x27;s die door de Apache-server van EasyPHP worden geleverd</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>cgi-bin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">structuur waarin CGI-scripts voor de Apache-server kunnen worden geplaatst</div></td></tr></table>
+
+<p>Het belangrijkste voordeel van EasyPHP is dat de applicatie vooraf geconfigureerd wordt geleverd. Apache, PHP en MySQL zijn dus al geconfigureerd om samen te werken. Wanneer u <em>EasyPhp</em> start via de snelkoppeling in het programmamenu, verschijnt er een pictogram rechtsonder op het scherm.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015400000048716652DD.png" width="340" height="72" style="display:inline-block; margin:4px;width:8.996cm;height:1.905cm;" class="odt-zoomable" data-zoom-src="images/100000000000015400000048716652DD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000890000001D341042E0.png" width="137" height="29" style="display:inline-block; margin:4px;width:3.625cm;height:0.767cm;" class="odt-zoomable" data-zoom-src="images/10000000000000890000001D341042E0.png" /></td></tr></table>
+
+<p>De E met een rode stip moet knipperen als de webserver <em>Apache</em> en de database <em>MySQL</em> operationeel zijn. Als je er met de rechtermuisknop op klikt, verschijnen er menuopties:</p>
+<p><img src="images/100000000000006E000000A9539191D3.png" width="110" height="169" style="width:2.91cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000006E000000A9539191D3.png" /></p>
+<p>Met de optie <em>Administration</em> kun je instellingen aanpassen en de werking testen:</p>
+<p><img src="images/10000000000002DF0000016D6CB044FE.png" width="680" height="338" style="width:17.992cm;height:8.931cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002DF0000016D6CB044FE.png" /></p>
+<p><span id="toc67828563" name="toc67828563" class="odt-bookmark-anchor"></span>
+<span id="toc57014794" name="toc57014794" class="odt-bookmark-anchor"></span>
+<span id="toc18463279" name="toc18463279" class="odt-bookmark-anchor"></span>
+<span id="toc14772374" name="toc14772374" class="odt-bookmark-anchor"></span></p>
+<h3 id="1031-configuratie-van-de-interpreter-php">10.3.1. <span style="color: #4f81bd">Configuratie van de interpreter PHP</span></h3>
+<p>Met de knop <strong>‘php-info’</strong> kunt u controleren of de combinatie Apache-PHP correct werkt: er verschijnt dan een informatiepagina PHP:</p>
+<p><img src="images/10000000000002DF000001573392C759.png" width="680" height="317" style="width:17.992cm;height:8.387cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002DF000001573392C759.png" /></p>
+<p>De knop <strong>&#x27;Extensies&#x27;</strong> toont een lijst met de geïnstalleerde extensies voor PHP. Dit zijn in feite bibliotheken met functies.</p>
+<p><img src="images/1000000000000189000000DF999A8FC1.png" width="393" height="223" style="width:10.398cm;height:5.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000189000000DF999A8FC1.png" /></p>
+<p>Het bovenstaande scherm laat bijvoorbeeld zien dat de functies die nodig zijn voor het gebruik van de database MySQL inderdaad aanwezig zijn.</p>
+<p>De knop <strong>‘Instellingen’</strong> toont de <em>login/motdepasse</em> van de beheerder van de database MySQL.</p>
+<p><img src="images/100000000000012E0000004DC39428BD.png" width="302" height="77" style="width:7.99cm;height:2.037cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012E0000004DC39428BD.png" /></p>
+<p>Het gebruik van de database MySQL valt buiten het bestek van deze korte presentatie, maar het is hier duidelijk dat er een wachtwoord moet worden ingesteld voor de databasebeheerder. </p>
+<p><span id="toc67828564" name="toc67828564" class="odt-bookmark-anchor"></span>
+<span id="toc57014795" name="toc57014795" class="odt-bookmark-anchor"></span>
+<span id="toc18463280" name="toc18463280" class="odt-bookmark-anchor"></span>
+<span id="toc14772375" name="toc14772375" class="odt-bookmark-anchor"></span></p>
+<h3 id="1032-apache-beheer">10.3.2. <span style="color: #4f81bd">Apache-beheer</span></h3>
+<p>Nog steeds op de beheerpagina van EasyPHP kunt u via de link <strong>‘uw aliassen’</strong> aliassen instellen die aan een map zijn gekoppeld. Hierdoor kunt u webpagina’s elders plaatsen dan in de map www van de boomstructuur van easyPhp.</p>
+<p><img src="images/10000000000002D10000010047855AB1.png" width="680" height="242" style="width:17.992cm;height:6.391cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D10000010047855AB1.png" /></p>
+<p>Als u op de bovenstaande pagina de volgende gegevens invoert:</p>
+<p><img src="images/10000000000001F70000005F1EE8B944.png" width="503" height="95" style="width:13.309cm;height:2.514cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F70000005F1EE8B944.png" /></p>
+<p>en de knop <em>valider</em> gebruikt, worden de volgende regels toegevoegd aan het bestand <em>&lt;easyphp&gt;\apache\conf\httpd.conf</em>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>    <span class="n">Alias</span> <span class="o">/</span><span class="n">st</span><span class="o">/</span> <span class="s2">&quot;e:/data/serge/web/&quot;</span>
+<a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>
+<a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>    <span class="o">&lt;</span><span class="n">Directory</span> <span class="s2">&quot;e:/data/serge/web&quot;</span><span class="o">&gt;</span>
+<a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>        <span class="n">Options</span> <span class="n">FollowSymLinks</span> <span class="n">Indexes</span>
+<a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>        <span class="n">AllowOverride</span> <span class="kc">None</span>
+<a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>        <span class="n">Order</span> <span class="n">deny</span><span class="p">,</span><span class="n">allow</span>
+<a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a>        <span class="n">allow</span> <span class="kn">from</span><span class="w"> </span><span class="mf">127.0.0.1</span>
+<a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a>        <span class="n">deny</span> <span class="kn">from</span><span class="w"> </span><span class="nn">all</span>
+<a id="__codelineno-21-9" name="__codelineno-21-9" href="#__codelineno-21-9"></a>    <span class="o">&lt;/</span><span class="n">Directory</span><span class="o">&gt;</span>
+</code></pre></div>
+<p><em>&lt;easyphp&gt;</em> verwijst naar de installatiemap van EasyPHP. <em>httpd.conf</em> is het configuratiebestand van de Apache-server. Je kunt dus hetzelfde doen door dit bestand rechtstreeks te bewerken. Een wijziging in het bestand <em>httpd.conf</em> wordt normaal gesproken onmiddellijk door Apache verwerkt. Mocht dit niet het geval zijn, dan moet je de server stoppen en vervolgens opnieuw starten, altijd via het EasyPHP-pictogram: </p>
+<p><img src="images/100000000000006E000000A9539191D3.png" width="110" height="169" style="width:2.91cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000006E000000A9539191D3.png" /></p>
+<p>Om ons voorbeeld af te ronden, kunnen we nu webpagina’s in de mapstructuur <em>e:\data\serge\web</em> plaatsen: </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>dos&gt;dir e:\data\serge\web\html\balises.htm
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>
+<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>14/07/2002  17:02                3 767 balises.htm
+</code></pre></div>
+<p>en deze pagina opvragen met behulp van de alias <strong>st</strong>:</p>
+<p><img src="images/100000000000018800000127CABE7D97.png" width="392" height="295" style="width:10.372cm;height:7.805cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018800000127CABE7D97.png" /></p>
+<p>In dit voorbeeld is de Apache-server geconfigureerd om op poort 81 te werken. De standaardpoort is 80. Dit wordt bepaald door de volgende regel in het bestand <em>httpd.conf dat we</em> al eerder zijn tegengekomen:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Port 81
+</code></pre></div>
+<p><span id="toc67828565" name="toc67828565" class="odt-bookmark-anchor"></span>
+<span id="toc57014796" name="toc57014796" class="odt-bookmark-anchor"></span>
+<span id="toc18463281" name="toc18463281" class="odt-bookmark-anchor"></span>
+<span id="toc14772376" name="toc14772376" class="odt-bookmark-anchor"></span></p>
+<h3 id="1033-het-apache-configuratiebestand-htpdconf-htpdconf">10.3.3. <span style="color: #4f81bd">Het Apache-configuratiebestand [htpd.conf] htpd.conf</span></h3>
+<p>Als je Apache wat gedetailleerder wilt configureren, moet je het configuratiebestand <em>httpd.conf,</em> dat zich hier in de map <em>&lt;easyphp&gt;\apache\conf</em> bevindt, “met de hand” aanpassen:</p>
+<p><img src="images/100000000000014E000000E6ACD5247E.png" width="334" height="230" style="width:8.837cm;height:6.085cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014E000000E6ACD5247E.png" /></p>
+<p>Hier volgen enkele belangrijke punten uit dit configuratiebestand:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">ligne(s)</span><span style="font-weight:bold"></span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>rol</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>ServerRoot &quot;D:/Program Files/Apache Group/Apache&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft de map aan waarin de Apache-structuur zich bevindt</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Port 80
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft aan op welke poort de webserver zal werken. Meestal is dit 80. Door deze regel te wijzigen, kan de webserver op een andere poort worden ingesteld</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>ServerAdmin root@istia.univ-angers.fr
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">het e-mailadres van de beheerder van de Apache-server</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>ServerName stahe.istia.uang
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de naam van de machine waarop de Apache-server draait</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>ServerRoot &quot;E:/Program Files/EasyPHP/apache&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de installatiemap van de Apache-server. Wanneer er in het configuratiebestand relatieve bestandsnamen voorkomen, zijn deze relatief ten opzichte van deze map.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>DocumentRoot &quot;E:/Program Files/EasyPHP/www&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de hoofdmap van de boomstructuur van de webpagina&#x27;s die door de server worden geleverd. Hier komt de url<i> http://machine/rep1/fic1.html </i>overeen met het bestand <i>E:\Program Files\EasyPHP\www\rep1\fic1.html</i></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>&lt;Directory &quot;E:/Program Files/EasyPHP/www&quot;&gt;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">stelt de eigenschappen van de vorige map in</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>ErrorLog logs/error.log
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">logmap, dus in feite <i>&lt;ServerRoot&gt;\logs\error.log</i>: <i>E:\Program Files\EasyPHP\apache\logs\error.log</i>. Dit is het bestand dat u moet raadplegen als u merkt dat de Apache-server niet werkt.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>    ScriptAlias /cgi-bin/ &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><i>E:\Program Files\EasyPHP\cgi-bin </i>is de hoofdmap van de directorystructuur waar u CGI-scripts kunt plaatsen. De URL van het script CGI <i>E:\http://machine/cgi-bin/rep1/script1.pl </i>is dus URL<i>http://machine/cgi-bin/rep1/script1.pl.Program Files\EasyPHP\cgi-bin\rep1\script1.pl</i>.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>&lt;Directory &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;&gt;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">stelt de eigenschappen van de bovenstaande map in</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>LoadModule php4_module &quot;E:/Program Files/EasyPHP/php/php4apache.dll&quot;
+<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a>AddModule mod_php4.c
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">regels voor het laden van modules waarmee Apache met PHP4 kan werken.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>    AddType application/x-httpd-php .phtml .pwml .php3 .php4 .php .php2 .inc
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">stelt de bestandsextensies in die moeten worden beschouwd als bestanden die door PHP moeten worden verwerkt</div></td></tr></table>
+
+<p><span id="toc67828566" name="toc67828566" class="odt-bookmark-anchor"></span>
+<span id="toc57014797" name="toc57014797" class="odt-bookmark-anchor"></span>
+<span id="toc18463282" name="toc18463282" class="odt-bookmark-anchor"></span>
+<span id="toc14772377" name="toc14772377" class="odt-bookmark-anchor"></span></p>
+<h3 id="1034-beheer-van-mysql-met-phpmyadmin">10.3.4. <span style="color: #4f81bd"><strong>Beheer van MySQL met PhpMyAdmin</strong></span></h3>
+<p>Op de beheerpagina van EasyPhp klikt u op de knop <strong>PhpMyAdmin</strong>: </p>
+<p><img src="images/100000000000032D0000015989006742.png" width="680" height="289" style="width:17.979cm;height:7.634cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000032D0000015989006742.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Via de vervolgkeuzelijst onder <i>Accueil </i>kunt u de huidige databases bekijken.</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000008A000000A9290338B1.png" width="138" height="169" style="display:inline-block; margin:4px;width:3.651cm;height:4.471cm;" class="odt-zoomable" data-zoom-src="images/100000000000008A000000A9290338B1.png" /></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Het getal tussen haakjes is het aantal tabellen. Als je een database selecteert, worden de tabellen daarin weergegeven:</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000086000000EC977ACD13.png" width="134" height="236" style="display:inline-block; margin:4px;width:3.545cm;height:6.244cm;" class="odt-zoomable" data-zoom-src="images/1000000000000086000000EC977ACD13.png" /></td></tr></table>
+
+<p>De webpagina biedt een aantal bewerkingen op de database:</p>
+<p><img src="images/10000000000002B50000010B3AC00C67.png" width="680" height="262" style="width:17.992cm;height:6.932cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002B50000010B3AC00C67.png" /></p>
+<p>Als je op de link <em>Afficher</em> van <em>user</em> klikt:</p>
+<p><img src="images/100000000000021A0000011EC1D790F4.png" width="538" height="286" style="width:14.235cm;height:7.567cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021A0000011EC1D790F4.png" /></p>
+<p>Er is hier slechts één gebruiker: root, de beheerder van MySQL. Door de link <em>Modifier</em> te volgen, zou men het wachtwoord kunnen wijzigen, dat momenteel leeg is, wat niet aan te raden is voor een beheerder. We zullen verder niets zeggen over <em>PhpMyAdmin</em>, een veelzijdig programma dat een uitgebreide beschrijving van meerdere pagina’s zou verdienen.</p>
+<p><span id="toc67828567" name="toc67828567" class="odt-bookmark-anchor"></span>
+<span id="toc57014798" name="toc57014798" class="odt-bookmark-anchor"></span>
+<span id="toc18463283" name="toc18463283" class="odt-bookmark-anchor"></span>
+<span id="toc14772378" name="toc14772378" class="odt-bookmark-anchor"></span></p>
+<h2 id="104-php">10.4. <span style="color: #4f81bd">PHP</span></h2>
+<p>We hebben gezien hoe we PHP kunnen verkrijgen via de applicatie EasyPhp. Om PHP rechtstreeks te verkrijgen, gaan we naar de website <strong>http://www.php.net.</strong> PHP is niet alleen bruikbaar op het web. Je kunt het ook als scripttaal onder Windows gebruiken. Maak het volgende script aan en sla het op onder de naam <em>date.php</em>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>&lt;?
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>   // PHP-script dat de tijd weergeeft
+<a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a>  $maintenant=date(&quot;j/m/y, H:i:s&quot;,time());
+<a id="__codelineno-36-4" name="__codelineno-36-4" href="#__codelineno-36-4"></a>  echo &quot;Nous sommes le $maintenant&quot;;
+<a id="__codelineno-36-5" name="__codelineno-36-5" href="#__codelineno-36-5"></a>?&gt;
+</code></pre></div>
+<p>Ga in een venster met de naam DOS naar de map van [date.php] en voer het programma uit<strong>:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>dos&gt;&quot;e:\program files\easyphp\php\php.exe&quot; date.php
+<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>X-Powered-By: PHP/4.2.0
+<a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a>Content-type: text/html
+<a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a>
+<a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a>Nous sommes le 18/07/02, 09:31:01
+</code></pre></div>
+<p><span id="toc67828568" name="toc67828568" class="odt-bookmark-anchor"></span>
+<span id="toc57014799" name="toc57014799" class="odt-bookmark-anchor"></span>
+<span id="toc18463284" name="toc18463284" class="odt-bookmark-anchor"></span>
+<span id="toc14772379" name="toc14772379" class="odt-bookmark-anchor"></span></p>
+<h2 id="105-perl">10.5. <span style="color: #4f81bd"><strong>PERL</strong></span></h2>
+<p>Het is aan te raden dat Internet Explorer al is geïnstalleerd. Als dit het geval is, zal Active Perl het zo configureren dat het PERL-scripts in de HTML-pagina&#x27;s accepteert; deze scripts worden vervolgens door IE zelf aan de clientzijde uitgevoerd. De website van Active Perl is te vinden op URL <strong>http://www.activestate.comA</strong>. Na de installatie wordt PERL geïnstalleerd in een map die we <strong>&lt;perl&gt;</strong> zullen noemen. Deze bevat de volgende mapstructuur:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>DEISL1   ISU        32 403  23/06/00  17:16 DeIsL1.isu
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>BIN            &lt;REP&gt;        23/06/00  17:15 bin
+<a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a>LIB            &lt;REP&gt;        23/06/00  17:15 lib
+<a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a>HTML           &lt;REP&gt;        23/06/00  17:15 html
+<a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a>EG             &lt;REP&gt;        23/06/00  17:15 eg
+<a id="__codelineno-38-6" name="__codelineno-38-6" href="#__codelineno-38-6"></a>SITE           &lt;REP&gt;        23/06/00  17:15 site
+<a id="__codelineno-38-7" name="__codelineno-38-7" href="#__codelineno-38-7"></a>HTMLHELP       &lt;REP&gt;        28/06/00  18:37 htmlhelp
+</code></pre></div>
+<p>Het uitvoerbare bestand <em>perl.exe</em> bevindt zich in <strong>&lt;perl&gt;\bin</strong>. Perl is een scripttaal die onder Windows en Unix draait. Het wordt bovendien gebruikt bij het programmeren van WEB. Laten we een eerste script schrijven:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="err">#</span><span class="w"> </span><span class="nx">PERL</span><span class="o">-</span><span class="nx">script</span><span class="w"> </span><span class="nx">dat</span><span class="w"> </span><span class="nx">de</span><span class="w"> </span><span class="nx">tijd</span><span class="w"> </span><span class="nx">weergeeft</span>
+<a id="__codelineno-39-2" name="__codelineno-39-2" href="#__codelineno-39-2"></a>
+<a id="__codelineno-39-3" name="__codelineno-39-3" href="#__codelineno-39-3"></a><span class="err">#</span><span class="w"> </span><span class="nx">modules</span>
+<a id="__codelineno-39-4" name="__codelineno-39-4" href="#__codelineno-39-4"></a><span class="nx">use</span><span class="w"> </span><span class="nx">strict</span><span class="p">;</span>
+<a id="__codelineno-39-5" name="__codelineno-39-5" href="#__codelineno-39-5"></a>
+<a id="__codelineno-39-6" name="__codelineno-39-6" href="#__codelineno-39-6"></a><span class="err">#</span><span class="w"> </span><span class="nx">programma</span>
+<a id="__codelineno-39-7" name="__codelineno-39-7" href="#__codelineno-39-7"></a><span class="nx">my</span><span class="w"> </span><span class="p">(</span><span class="nx">$secondes</span><span class="p">,</span><span class="nx">$minutes</span><span class="p">,</span><span class="nx">$heure</span><span class="p">)</span><span class="o">=</span><span class="nx">localtime</span><span class="p">(</span><span class="nx">time</span><span class="p">);</span>
+<a id="__codelineno-39-8" name="__codelineno-39-8" href="#__codelineno-39-8"></a><span class="nx">print</span><span class="w"> </span><span class="s2">&quot;Il est $heure:$minutes:$secondes\n&quot;</span><span class="p">;</span>
+</code></pre></div>
+<p>Sla dit script op in een bestand met de naam <em>heure.pl</em>. Open een venster met de naam DOS, ga naar de map waarin het vorige script staat en voer het uit:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>dos&gt;e:\perl\bin\perl.exe heure.pl
+<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a>Il est 9:34:21
+</code></pre></div>
+<p><span id="toc67828569" name="toc67828569" class="odt-bookmark-anchor"></span>
+<span id="toc57014800" name="toc57014800" class="odt-bookmark-anchor"></span>
+<span id="toc18463285" name="toc18463285" class="odt-bookmark-anchor"></span>
+<span id="toc14772380" name="toc14772380" class="odt-bookmark-anchor"></span></p>
+<h2 id="106-vbscript-javascript-perlscript">10.6. <span style="color: #4f81bd">Vbscript, Javascript, Perlscript</span></h2>
+<p>Dit zijn scripttalen voor Windows. Ze kunnen in verschillende omgevingen worden uitgevoerd, zoals</p>
+<ul>
+  <li><i>Windows Scripting Host </i>voor direct gebruik in Windows, met name voor het schrijven van scripts voor systeembeheer
+  </li>
+  <li><i>Internet Explorer</i>. Het wordt dan gebruikt binnen HTML-pagina’s, waaraan het een zekere mate van interactiviteit toevoegt die onmogelijk te bereiken is met alleen de taal HTML.
+  </li>
+  <li><i>Internet Information Server </i>(IIS), de webserver van Microsoft op NT/2000, en zijn tegenhanger <i>Personal Web Server </i>(PWS) op Win9x. In dit geval wordt VBScript gebruikt voor server-side programmering, een technologie die door Microsoft ASP (<i>Active Server Pages</i>) wordt genoemd.
+  </li>
+</ul>
+
+<p>Het installatiebestand kan worden gedownload via de URL: <em>http://msdn.microsoft.com/scripting</em> en volg de links <em>naar Windows Script</em>. Er worden geïnstalleerd:</p>
+<ul>
+  <li>de <i>Windows Scripting Host</i>-container, waarmee verschillende scripttalen kunnen worden gebruikt, zoals VBScript en JavaScript, maar ook andere talen zoals PerlScript, dat bij Active Perl wordt geleverd.
+  </li>
+  <li>een VBscript-interpreter
+  </li>
+  <li>een JavaScript-interpreter
+  </li>
+</ul>
+
+<p>Laten we een paar snelle tests uitvoeren. Laten we het volgende programma <em>vbscript</em> schrijven:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a><span class="c1">&#39; een klasse</span>
+<a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a><span class="kd">class</span><span class="w"> </span><span class="nc">personne</span>
+<a id="__codelineno-41-3" name="__codelineno-41-3" href="#__codelineno-41-3"></a><span class="w">  </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">nom</span>
+<a id="__codelineno-41-4" name="__codelineno-41-4" href="#__codelineno-41-4"></a><span class="w">  </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">age</span>
+<a id="__codelineno-41-5" name="__codelineno-41-5" href="#__codelineno-41-5"></a><span class="k">End</span><span class="w"> </span><span class="k">class</span>
+<a id="__codelineno-41-6" name="__codelineno-41-6" href="#__codelineno-41-6"></a>
+<a id="__codelineno-41-7" name="__codelineno-41-7" href="#__codelineno-41-7"></a><span class="c1">&#39; aanmaken van een persoonobject</span>
+<a id="__codelineno-41-8" name="__codelineno-41-8" href="#__codelineno-41-8"></a><span class="k">Set</span><span class="w"> </span><span class="n">p1</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">personne</span>
+<a id="__codelineno-41-9" name="__codelineno-41-9" href="#__codelineno-41-9"></a><span class="k">With</span><span class="w"> </span><span class="n">p1</span>
+<a id="__codelineno-41-10" name="__codelineno-41-10" href="#__codelineno-41-10"></a><span class="w">  </span><span class="p">.</span><span class="n">nom</span><span class="o">=</span><span class="s2">&quot;dupont&quot;</span>
+<a id="__codelineno-41-11" name="__codelineno-41-11" href="#__codelineno-41-11"></a><span class="w">  </span><span class="p">.</span><span class="n">age</span><span class="o">=</span><span class="mi">18</span>
+<a id="__codelineno-41-12" name="__codelineno-41-12" href="#__codelineno-41-12"></a><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+<a id="__codelineno-41-13" name="__codelineno-41-13" href="#__codelineno-41-13"></a>
+<a id="__codelineno-41-14" name="__codelineno-41-14" href="#__codelineno-41-14"></a><span class="c1">&#39; weergave van de eigenschappen van persoon p1</span>
+<a id="__codelineno-41-15" name="__codelineno-41-15" href="#__codelineno-41-15"></a><span class="k">With</span><span class="w"> </span><span class="n">p1</span>
+<a id="__codelineno-41-16" name="__codelineno-41-16" href="#__codelineno-41-16"></a><span class="w">  </span><span class="n">wscript</span><span class="p">.</span><span class="n">echo</span><span class="w"> </span><span class="s2">&quot;nom=&quot;</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">.</span><span class="n">nom</span>
+<a id="__codelineno-41-17" name="__codelineno-41-17" href="#__codelineno-41-17"></a><span class="w">  </span><span class="n">wscript</span><span class="p">.</span><span class="n">echo</span><span class="w"> </span><span class="s2">&quot;age=&quot;</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">.</span><span class="n">age</span>
+<a id="__codelineno-41-18" name="__codelineno-41-18" href="#__codelineno-41-18"></a><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+</code></pre></div>
+<p>Dit programma maakt gebruik van objecten. Laten we het <em>objets.vbs</em> noemen (de extensie vbs duidt op een VBScript-bestand). Ga naar de map waarin het zich bevindt en voer het uit:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>dos&gt;cscript objets.vbs
+<a id="__codelineno-42-2" name="__codelineno-42-2" href="#__codelineno-42-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-42-3" name="__codelineno-42-3" href="#__codelineno-42-3"></a>Copyright (C) Microsoft Corporation 1996-2001. All rights reserved.
+<a id="__codelineno-42-4" name="__codelineno-42-4" href="#__codelineno-42-4"></a>
+<a id="__codelineno-42-5" name="__codelineno-42-5" href="#__codelineno-42-5"></a>nom=dupont
+<a id="__codelineno-42-6" name="__codelineno-42-6" href="#__codelineno-42-6"></a>age=18
+</code></pre></div>
+<p>Laten we nu het volgende JavaScript-programma schrijven dat gebruikmaakt van arrays:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>// array in een variant
+<a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a>// lege array
+<a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a>tableau=new Array();
+<a id="__codelineno-43-4" name="__codelineno-43-4" href="#__codelineno-43-4"></a>affiche(tableau);
+<a id="__codelineno-43-5" name="__codelineno-43-5" href="#__codelineno-43-5"></a>// array groeit dynamisch
+<a id="__codelineno-43-6" name="__codelineno-43-6" href="#__codelineno-43-6"></a>for(i=0;i<span class="p">&lt;</span><span class="nt">3</span><span class="err">;</span><span class="na">i</span><span class="err">++){</span>
+<a id="__codelineno-43-7" name="__codelineno-43-7" href="#__codelineno-43-7"></a>  <span class="na">tableau</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">);</span>
+<a id="__codelineno-43-8" name="__codelineno-43-8" href="#__codelineno-43-8"></a><span class="err">}</span>
+<a id="__codelineno-43-9" name="__codelineno-43-9" href="#__codelineno-43-9"></a><span class="err">//</span> <span class="na">tabel</span> <span class="na">weergeven</span>
+<a id="__codelineno-43-10" name="__codelineno-43-10" href="#__codelineno-43-10"></a><span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">);</span>
+<a id="__codelineno-43-11" name="__codelineno-43-11" href="#__codelineno-43-11"></a><span class="err">//</span> <span class="na">nogmaals</span>
+<a id="__codelineno-43-12" name="__codelineno-43-12" href="#__codelineno-43-12"></a><span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">3;i&lt;6;i++){</span>
+<a id="__codelineno-43-13" name="__codelineno-43-13" href="#__codelineno-43-13"></a>  <span class="na">tableau</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">);</span>
+<a id="__codelineno-43-14" name="__codelineno-43-14" href="#__codelineno-43-14"></a><span class="err">}</span>
+<a id="__codelineno-43-15" name="__codelineno-43-15" href="#__codelineno-43-15"></a><span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">);</span>
+<a id="__codelineno-43-16" name="__codelineno-43-16" href="#__codelineno-43-16"></a>
+<a id="__codelineno-43-17" name="__codelineno-43-17" href="#__codelineno-43-17"></a><span class="err">//</span> <span class="na">meerdimensionale</span> <span class="na">tabellen</span>
+<a id="__codelineno-43-18" name="__codelineno-43-18" href="#__codelineno-43-18"></a><span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">-----------------------------</span><span class="err">&quot;);</span>
+<a id="__codelineno-43-19" name="__codelineno-43-19" href="#__codelineno-43-19"></a>
+<a id="__codelineno-43-20" name="__codelineno-43-20" href="#__codelineno-43-20"></a><span class="na">tableau2</span><span class="o">=</span><span class="s">new</span> <span class="na">Array</span><span class="err">();</span>
+<a id="__codelineno-43-21" name="__codelineno-43-21" href="#__codelineno-43-21"></a><span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;3;i++){</span>
+<a id="__codelineno-43-22" name="__codelineno-43-22" href="#__codelineno-43-22"></a>  <span class="na">tableau2</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">new</span> <span class="na">Array</span><span class="err">());</span>
+<a id="__codelineno-43-23" name="__codelineno-43-23" href="#__codelineno-43-23"></a>  <span class="na">for</span><span class="err">(</span><span class="na">j</span><span class="o">=</span><span class="s">0;j&lt;4;j++){</span>
+<a id="__codelineno-43-24" name="__codelineno-43-24" href="#__codelineno-43-24"></a>    <span class="na">tableau2</span><span class="err">[</span><span class="na">i</span><span class="err">].</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">+</span><span class="na">j</span><span class="err">);</span>
+<a id="__codelineno-43-25" name="__codelineno-43-25" href="#__codelineno-43-25"></a>  <span class="err">}//</span><span class="na">for</span> <span class="na">j</span>
+<a id="__codelineno-43-26" name="__codelineno-43-26" href="#__codelineno-43-26"></a><span class="err">}//</span> <span class="na">for</span> <span class="na">i</span>
+<a id="__codelineno-43-27" name="__codelineno-43-27" href="#__codelineno-43-27"></a><span class="na">affiche2</span><span class="err">(</span><span class="na">tableau2</span><span class="err">);</span>
+<a id="__codelineno-43-28" name="__codelineno-43-28" href="#__codelineno-43-28"></a>
+<a id="__codelineno-43-29" name="__codelineno-43-29" href="#__codelineno-43-29"></a><span class="err">//</span> <span class="na">einde</span>
+<a id="__codelineno-43-30" name="__codelineno-43-30" href="#__codelineno-43-30"></a><span class="na">WScript</span><span class="err">.</span><span class="na">quit</span><span class="err">(</span><span class="na">0</span><span class="err">);</span>
+<a id="__codelineno-43-31" name="__codelineno-43-31" href="#__codelineno-43-31"></a>
+<a id="__codelineno-43-32" name="__codelineno-43-32" href="#__codelineno-43-32"></a><span class="err">//</span> <span class="na">---------------------------------------------------------</span>
+<a id="__codelineno-43-33" name="__codelineno-43-33" href="#__codelineno-43-33"></a><span class="na">function</span> <span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">){</span>
+<a id="__codelineno-43-34" name="__codelineno-43-34" href="#__codelineno-43-34"></a>  <span class="err">//</span> <span class="na">tabel</span> <span class="na">weergeven</span>
+<a id="__codelineno-43-35" name="__codelineno-43-35" href="#__codelineno-43-35"></a>  <span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;tableau.length;i++){</span>
+<a id="__codelineno-43-36" name="__codelineno-43-36" href="#__codelineno-43-36"></a>    <span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">tableau</span><span class="err">[&quot;</span> <span class="err">+</span> <span class="na">i</span> <span class="err">+</span> <span class="err">&quot;]=&quot;</span> <span class="err">+</span> <span class="na">tableau</span><span class="err">[</span><span class="na">i</span><span class="err">]);</span>
+<a id="__codelineno-43-37" name="__codelineno-43-37" href="#__codelineno-43-37"></a>  <span class="err">}//</span><span class="na">voor</span>
+<a id="__codelineno-43-38" name="__codelineno-43-38" href="#__codelineno-43-38"></a><span class="err">}//</span><span class="na">functie</span>
+<a id="__codelineno-43-39" name="__codelineno-43-39" href="#__codelineno-43-39"></a>
+<a id="__codelineno-43-40" name="__codelineno-43-40" href="#__codelineno-43-40"></a><span class="err">//</span> <span class="na">---------------------------------------------------------</span>
+<a id="__codelineno-43-41" name="__codelineno-43-41" href="#__codelineno-43-41"></a><span class="na">function</span> <span class="na">affiche2</span><span class="err">(</span><span class="na">tableau</span><span class="err">){</span>
+<a id="__codelineno-43-42" name="__codelineno-43-42" href="#__codelineno-43-42"></a>  <span class="err">//</span> <span class="na">tabel</span> <span class="na">weergeven</span>
+<a id="__codelineno-43-43" name="__codelineno-43-43" href="#__codelineno-43-43"></a>  <span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;tableau.length;i++){</span>
+<a id="__codelineno-43-44" name="__codelineno-43-44" href="#__codelineno-43-44"></a>    <span class="na">for</span><span class="err">(</span><span class="na">j</span><span class="o">=</span><span class="s">0;j&lt;tableau[i].length;j++){</span>
+<a id="__codelineno-43-45" name="__codelineno-43-45" href="#__codelineno-43-45"></a>      <span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">tableau</span><span class="err">[&quot;</span> <span class="err">+</span> <span class="na">i</span> <span class="err">+</span> <span class="err">&quot;,&quot;</span> <span class="err">+</span> <span class="na">j</span> <span class="err">+</span> <span class="err">&quot;]=&quot;</span> <span class="err">+</span> <span class="na">tableau</span><span class="err">[</span><span class="na">i</span><span class="err">][</span><span class="na">j</span><span class="err">]);</span>
+<a id="__codelineno-43-46" name="__codelineno-43-46" href="#__codelineno-43-46"></a>    <span class="err">}//</span> <span class="na">for</span> <span class="na">j</span>
+<a id="__codelineno-43-47" name="__codelineno-43-47" href="#__codelineno-43-47"></a>  <span class="err">}//</span><span class="na">for</span> <span class="na">i</span>
+<a id="__codelineno-43-48" name="__codelineno-43-48" href="#__codelineno-43-48"></a><span class="err">}//</span><span class="na">functie</span>
+</code></pre></div>
+<p>Dit programma maakt gebruik van tabellen. Laten we het <em>tableaux.js</em> noemen (het achtervoegsel js duidt op een JavaScript-bestand). Ga naar de map waarin het zich bevindt en voer het uit:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>dos&gt;cscript tableaux.js
+<a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-44-3" name="__codelineno-44-3" href="#__codelineno-44-3"></a>Copyright (C) Microsoft Corporation 1996-2001. Tous droits réservés.
+<a id="__codelineno-44-4" name="__codelineno-44-4" href="#__codelineno-44-4"></a>
+<a id="__codelineno-44-5" name="__codelineno-44-5" href="#__codelineno-44-5"></a>tableau[0]=0
+<a id="__codelineno-44-6" name="__codelineno-44-6" href="#__codelineno-44-6"></a>tableau[1]=10
+<a id="__codelineno-44-7" name="__codelineno-44-7" href="#__codelineno-44-7"></a>tableau[2]=20
+<a id="__codelineno-44-8" name="__codelineno-44-8" href="#__codelineno-44-8"></a>tableau[0]=0
+<a id="__codelineno-44-9" name="__codelineno-44-9" href="#__codelineno-44-9"></a>tableau[1]=10
+<a id="__codelineno-44-10" name="__codelineno-44-10" href="#__codelineno-44-10"></a>tableau[2]=20
+<a id="__codelineno-44-11" name="__codelineno-44-11" href="#__codelineno-44-11"></a>tableau[3]=30
+<a id="__codelineno-44-12" name="__codelineno-44-12" href="#__codelineno-44-12"></a>tableau[4]=40
+<a id="__codelineno-44-13" name="__codelineno-44-13" href="#__codelineno-44-13"></a>tableau[5]=50
+<a id="__codelineno-44-14" name="__codelineno-44-14" href="#__codelineno-44-14"></a>-----------------------------
+<a id="__codelineno-44-15" name="__codelineno-44-15" href="#__codelineno-44-15"></a>tableau[0,0]=0
+<a id="__codelineno-44-16" name="__codelineno-44-16" href="#__codelineno-44-16"></a>tableau[0,1]=1
+<a id="__codelineno-44-17" name="__codelineno-44-17" href="#__codelineno-44-17"></a>tableau[0,2]=2
+<a id="__codelineno-44-18" name="__codelineno-44-18" href="#__codelineno-44-18"></a>tableau[0,3]=3
+<a id="__codelineno-44-19" name="__codelineno-44-19" href="#__codelineno-44-19"></a>tableau[1,0]=10
+<a id="__codelineno-44-20" name="__codelineno-44-20" href="#__codelineno-44-20"></a>tableau[1,1]=11
+<a id="__codelineno-44-21" name="__codelineno-44-21" href="#__codelineno-44-21"></a>tableau[1,2]=12
+<a id="__codelineno-44-22" name="__codelineno-44-22" href="#__codelineno-44-22"></a>tableau[1,3]=13
+<a id="__codelineno-44-23" name="__codelineno-44-23" href="#__codelineno-44-23"></a>tableau[2,0]=20
+<a id="__codelineno-44-24" name="__codelineno-44-24" href="#__codelineno-44-24"></a>tableau[2,1]=21
+<a id="__codelineno-44-25" name="__codelineno-44-25" href="#__codelineno-44-25"></a>tableau[2,2]=22
+<a id="__codelineno-44-26" name="__codelineno-44-26" href="#__codelineno-44-26"></a>tableau[2,3]=23
+</code></pre></div>
+<p>Tot slot nog een laatste voorbeeld in Perlscript. Om toegang te krijgen tot Perlscript moet Active Perl geïnstalleerd zijn.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>&lt;job id=&quot;PERL1&quot;&gt;
+<a id="__codelineno-45-2" name="__codelineno-45-2" href="#__codelineno-45-2"></a>  &lt;script language=&quot;PerlScript&quot;&gt;
+<a id="__codelineno-45-3" name="__codelineno-45-3" href="#__codelineno-45-3"></a>       # klassieke Perl
+<a id="__codelineno-45-4" name="__codelineno-45-4" href="#__codelineno-45-4"></a>    %dico=(&quot;maurice&quot;=&gt;&quot;juliette&quot;,&quot;philippe&quot;=&gt;&quot;marianne&quot;);
+<a id="__codelineno-45-5" name="__codelineno-45-5" href="#__codelineno-45-5"></a>    <span class="ni">@cles</span>= keys %dico;
+<a id="__codelineno-45-6" name="__codelineno-45-6" href="#__codelineno-45-6"></a>    for ($i=0;$i&lt;=$#sleutels;$i++){
+<a id="__codelineno-45-7" name="__codelineno-45-7" href="#__codelineno-45-7"></a>        $cle=$cles[$i];
+<a id="__codelineno-45-8" name="__codelineno-45-8" href="#__codelineno-45-8"></a>      $valeur=$dico{$cle};
+<a id="__codelineno-45-9" name="__codelineno-45-9" href="#__codelineno-45-9"></a>        $WScript-&gt;echo (&quot;clé=&quot;.$cle.&quot;, valeur=&quot;.$valeur);
+<a id="__codelineno-45-10" name="__codelineno-45-10" href="#__codelineno-45-10"></a>    }
+<a id="__codelineno-45-11" name="__codelineno-45-11" href="#__codelineno-45-11"></a>     # van het Perl-script dat gebruikmaakt van Windows Script-objecten
+<a id="__codelineno-45-12" name="__codelineno-45-12" href="#__codelineno-45-12"></a>    $dico=$WScript-&gt;CreateObject(&quot;Scripting.Dictionary&quot;);
+<a id="__codelineno-45-13" name="__codelineno-45-13" href="#__codelineno-45-13"></a>    $dico-&gt;add(&quot;maurice&quot;,&quot;juliette&quot;);
+<a id="__codelineno-45-14" name="__codelineno-45-14" href="#__codelineno-45-14"></a>    $dico-&gt;add(&quot;philippe&quot;,&quot;marianne&quot;);
+<a id="__codelineno-45-15" name="__codelineno-45-15" href="#__codelineno-45-15"></a>    $WScript-&gt;echo($dico-&gt;item(&quot;maurice&quot;));
+<a id="__codelineno-45-16" name="__codelineno-45-16" href="#__codelineno-45-16"></a>    $WScript-&gt;echo($dico-&gt;item(&quot;philippe&quot;));    
+<a id="__codelineno-45-17" name="__codelineno-45-17" href="#__codelineno-45-17"></a>  &lt;/script&gt;
+<a id="__codelineno-45-18" name="__codelineno-45-18" href="#__codelineno-45-18"></a>&lt;/job&gt;
+</code></pre></div>
+<p>Dit programma laat zien hoe twee woordenboeken worden aangemaakt en gebruikt: één op de klassieke Perl-manier, de andere met het <em>Scripting Dictionary</em>-object van Windows Script. Laten we deze code opslaan in het bestand <em>dico.wsf</em> (wsf is de extensie van Windows Script-bestanden). Ga naar de map van dit programma en voer het uit:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a>dos&gt;cscript dico.wsf
+<a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-46-3" name="__codelineno-46-3" href="#__codelineno-46-3"></a>Copyright (C) Microsoft Corporation 1996-2001. Tous droits réservés.
+<a id="__codelineno-46-4" name="__codelineno-46-4" href="#__codelineno-46-4"></a>
+<a id="__codelineno-46-5" name="__codelineno-46-5" href="#__codelineno-46-5"></a>clé=philippe, valeur=marianne
+<a id="__codelineno-46-6" name="__codelineno-46-6" href="#__codelineno-46-6"></a>clé=maurice, valeur=juliette
+<a id="__codelineno-46-7" name="__codelineno-46-7" href="#__codelineno-46-7"></a>juliette
+<a id="__codelineno-46-8" name="__codelineno-46-8" href="#__codelineno-46-8"></a>marianne
+</code></pre></div>
+<p>Perlscript kan gebruikmaken van de objecten uit de container waarin het wordt uitgevoerd. In dit geval waren dat objecten uit de Windows Script-container. In de context van webprogrammering kunnen de scripts VBscript, JavaScript en Perlscript worden uitgevoerd, hetzij binnen de browser IE, hetzij op een server PWS of IIS. Als het script enigszins complex is, kan het verstandig zijn om het buiten de webcontext te testen, binnen de Windows Script-container zoals eerder besproken. Op deze manier kunnen alleen de functies van het script worden getest die geen gebruik maken van objecten die specifiek zijn voor de browser of de server. Zelfs met deze beperking blijft deze mogelijkheid interessant, omdat het over het algemeen vrij onpraktisch is om scripts te debuggen die binnen webservers of browsers worden uitgevoerd.</p>
+<p><span id="toc67828570" name="toc67828570" class="odt-bookmark-anchor"></span>
+<span id="toc57014801" name="toc57014801" class="odt-bookmark-anchor"></span>
+<span id="toc18463286" name="toc18463286" class="odt-bookmark-anchor"></span>
+<span id="toc14772381" name="toc14772381" class="odt-bookmark-anchor"></span></p>
+<h2 id="107-java">10.7. <span style="color: #4f81bd">JAVA</span></h2>
+<p>Java is beschikbaar op URL: <strong>http://www.sun.com</strong> en wordt geïnstalleerd in een map die we <strong>&lt;java&gt;</strong> zullen noemen en die de volgende elementen bevat:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>22/05/2002  05:51       &lt;DIR&gt;          .
+<a id="__codelineno-47-2" name="__codelineno-47-2" href="#__codelineno-47-2"></a>22/05/2002  05:51       &lt;DIR&gt;          ..
+<a id="__codelineno-47-3" name="__codelineno-47-3" href="#__codelineno-47-3"></a>22/05/2002  05:51       &lt;DIR&gt;          bin
+<a id="__codelineno-47-4" name="__codelineno-47-4" href="#__codelineno-47-4"></a>22/05/2002  05:51       &lt;DIR&gt;          jre
+<a id="__codelineno-47-5" name="__codelineno-47-5" href="#__codelineno-47-5"></a>07/02/2002  12:52                8 277 README.txt
+<a id="__codelineno-47-6" name="__codelineno-47-6" href="#__codelineno-47-6"></a>07/02/2002  12:52               13 853 LICENSE
+<a id="__codelineno-47-7" name="__codelineno-47-7" href="#__codelineno-47-7"></a>07/02/2002  12:52                4 516 COPYRIGHT
+<a id="__codelineno-47-8" name="__codelineno-47-8" href="#__codelineno-47-8"></a>07/02/2002  12:52               15 290 readme.html
+<a id="__codelineno-47-9" name="__codelineno-47-9" href="#__codelineno-47-9"></a>22/05/2002  05:51       &lt;DIR&gt;          lib
+<a id="__codelineno-47-10" name="__codelineno-47-10" href="#__codelineno-47-10"></a>22/05/2002  05:51       &lt;DIR&gt;          include
+<a id="__codelineno-47-11" name="__codelineno-47-11" href="#__codelineno-47-11"></a>22/05/2002  05:51       &lt;DIR&gt;          demo
+<a id="__codelineno-47-12" name="__codelineno-47-12" href="#__codelineno-47-12"></a>07/02/2002  12:52           10 377 848 src.zip
+<a id="__codelineno-47-13" name="__codelineno-47-13" href="#__codelineno-47-13"></a>11/02/2002  12:55       &lt;DIR&gt;          docs
+</code></pre></div>
+<p>In <strong>de map &#x27;bin</strong>&#x27; vindt u <strong>javac.exe</strong>, de Java-compiler, en <strong>java.exe,</strong> de Java Virtual Machine. U kunt de volgende tests uitvoeren:</p>
+<ol>
+  <li>Schrijf het volgende script:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a><span class="c1">//Java-programma dat de tijd weergeeft</span>
+<a id="__codelineno-48-2" name="__codelineno-48-2" href="#__codelineno-48-2"></a>
+<a id="__codelineno-48-3" name="__codelineno-48-3" href="#__codelineno-48-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.io.*</span><span class="p">;</span>
+<a id="__codelineno-48-4" name="__codelineno-48-4" href="#__codelineno-48-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.*</span><span class="p">;</span>
+<a id="__codelineno-48-5" name="__codelineno-48-5" href="#__codelineno-48-5"></a>
+<a id="__codelineno-48-6" name="__codelineno-48-6" href="#__codelineno-48-6"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">heure</span><span class="p">{</span>
+<a id="__codelineno-48-7" name="__codelineno-48-7" href="#__codelineno-48-7"></a><span class="w">  </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">arg</span><span class="o">[]</span><span class="p">){</span>
+<a id="__codelineno-48-8" name="__codelineno-48-8" href="#__codelineno-48-8"></a><span class="w">     </span><span class="c1">// datum en tijd ophalen</span>
+<a id="__codelineno-48-9" name="__codelineno-48-9" href="#__codelineno-48-9"></a><span class="w">     </span><span class="n">Date</span><span class="w"> </span><span class="n">maintenant</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">Date</span><span class="p">();</span>
+<a id="__codelineno-48-10" name="__codelineno-48-10" href="#__codelineno-48-10"></a><span class="w">      </span><span class="c1">// we geven weer</span>
+<a id="__codelineno-48-11" name="__codelineno-48-11" href="#__codelineno-48-11"></a><span class="w">     </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Il est &quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getHours</span><span class="p">()</span><span class="o">+</span>
+<a id="__codelineno-48-12" name="__codelineno-48-12" href="#__codelineno-48-12"></a><span class="w">        </span><span class="s">&quot;:&quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getMinutes</span><span class="p">()</span><span class="o">+</span><span class="s">&quot;:&quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getSeconds</span><span class="p">());</span>
+<a id="__codelineno-48-13" name="__codelineno-48-13" href="#__codelineno-48-13"></a><span class="w">  </span><span class="p">}</span><span class="c1">//main</span>
+<a id="__codelineno-48-14" name="__codelineno-48-14" href="#__codelineno-48-14"></a><span class="p">}</span><span class="c1">//klasse</span>
+</code></pre></div>
+<ol>
+  <li>Sla dit programma op onder de naam <i>heure.java</i>. Open een venster met de naam DOS. Ga naar de map waarin het bestand <i>heure.java</i> staat en compileer het:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>dos&gt;c:\jdk1.3\bin\javac heure.java
+<a id="__codelineno-49-2" name="__codelineno-49-2" href="#__codelineno-49-2"></a>Note: heure.java uses or overrides a deprecated API.
+<a id="__codelineno-49-3" name="__codelineno-49-3" href="#__codelineno-49-3"></a>Note: Recompile with -deprecation for details.
+</code></pre></div>
+<p>In het bovenstaande commando moet [c:\jdk1.3\bin\javac] worden vervangen door het exacte pad naar de compiler <em>javac.exe</em>. In dezelfde map als <em>heure.java</em> moet u een bestand <em>heure.class</em> hebben staan; dit is het programma dat nu door de virtuele machine <em>java.exe</em> zal worden uitgevoerd.</p>
+<ol>
+  <li>Voer het programma uit:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>dos&gt;c:\jdk1.3\bin\java heure
+<a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a>Il est 10:44:2
+</code></pre></div>
+<p>In de bovenstaande opdracht moet [c:\jdk1.3\bin\java] worden vervangen door het exacte pad naar de Java-virtuele machine [java.exe]. </p>
+<p><span id="toc67828571" name="toc67828571" class="odt-bookmark-anchor"></span>
+<span id="toc57014802" name="toc57014802" class="odt-bookmark-anchor"></span>
+<span id="toc18463287" name="toc18463287" class="odt-bookmark-anchor"></span>
+<span id="toc14772382" name="toc14772382" class="odt-bookmark-anchor"></span></p>
+<h2 id="108-apache-server">10.8. <span style="color: #4f81bd"><strong>Apache-server</strong></span></h2>
+<p>We hebben gezien dat de Apache-server verkregen kan worden via de applicatie EasyPhp. Om deze rechtstreeks te verkrijgen, gaan we naar de website van Apache: <strong>http://www.apache.org.</strong> De installatie maakt een mappenstructuur aan waarin alle benodigde bestanden voor de server te vinden zijn. Laten we deze map <strong><em>&lt;apache&gt;</em></strong> noemen. Deze bevat een mappenstructuur die er ongeveer als volgt uitziet:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>UNINST   ISU       118 805  23/06/00  17:09 Uninst.isu
+<a id="__codelineno-51-2" name="__codelineno-51-2" href="#__codelineno-51-2"></a>HTDOCS         &lt;REP&gt;        23/06/00  17:09 htdocs
+<a id="__codelineno-51-3" name="__codelineno-51-3" href="#__codelineno-51-3"></a>APACHE~1 DLL       299 008  25/02/00  21:11 ApacheCore.dll
+<a id="__codelineno-51-4" name="__codelineno-51-4" href="#__codelineno-51-4"></a>ANNOUN~1             3 000  23/02/00  16:51 Announcement
+<a id="__codelineno-51-5" name="__codelineno-51-5" href="#__codelineno-51-5"></a>ABOUT_~1            13 197  31/03/99  18:42 ABOUT_APACHE
+<a id="__codelineno-51-6" name="__codelineno-51-6" href="#__codelineno-51-6"></a>APACHE   EXE        20 480  25/02/00  21:04 Apache.exe
+<a id="__codelineno-51-7" name="__codelineno-51-7" href="#__codelineno-51-7"></a>KEYS                36 437  20/08/99  11:57 KEYS
+<a id="__codelineno-51-8" name="__codelineno-51-8" href="#__codelineno-51-8"></a>LICENSE              2 907  01/01/99  13:04 LICENSE
+<a id="__codelineno-51-9" name="__codelineno-51-9" href="#__codelineno-51-9"></a>MAKEFI~1 TMP        27 370  11/01/00  13:47 Makefile.tmpl
+<a id="__codelineno-51-10" name="__codelineno-51-10" href="#__codelineno-51-10"></a>README               2 109  01/04/98   6:59 README
+<a id="__codelineno-51-11" name="__codelineno-51-11" href="#__codelineno-51-11"></a>README   NT          3 223  19/03/99   9:55 README.NT
+<a id="__codelineno-51-12" name="__codelineno-51-12" href="#__codelineno-51-12"></a>WARNIN~1 TXT           339  21/09/98  13:09 WARNING-NT.TXT
+<a id="__codelineno-51-13" name="__codelineno-51-13" href="#__codelineno-51-13"></a>BIN            &lt;REP&gt;        23/06/00  17:09 bin
+<a id="__codelineno-51-14" name="__codelineno-51-14" href="#__codelineno-51-14"></a>MODULES        &lt;REP&gt;        23/06/00  17:09 modules
+<a id="__codelineno-51-15" name="__codelineno-51-15" href="#__codelineno-51-15"></a>ICONS          &lt;REP&gt;        23/06/00  17:09 icons
+<a id="__codelineno-51-16" name="__codelineno-51-16" href="#__codelineno-51-16"></a>LOGS           &lt;REP&gt;        23/06/00  17:09 logs
+<a id="__codelineno-51-17" name="__codelineno-51-17" href="#__codelineno-51-17"></a>CONF           &lt;REP&gt;        23/06/00  17:09 conf
+<a id="__codelineno-51-18" name="__codelineno-51-18" href="#__codelineno-51-18"></a>CGI-BIN        &lt;REP&gt;        23/06/00  17:09 cgi-bin
+<a id="__codelineno-51-19" name="__codelineno-51-19" href="#__codelineno-51-19"></a>PROXY          &lt;REP&gt;        23/06/00  17:09 proxy
+<a id="__codelineno-51-20" name="__codelineno-51-20" href="#__codelineno-51-20"></a>INSTALL  LOG         3 779  23/06/00  17:09 install.log
+</code></pre></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>conf
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">map met Apache-configuratiebestanden</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a>logs
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">map met Apache-logbestanden (monitoring)</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>bin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de uitvoerbare bestanden van Apache</div></td></tr></table>
+
+<p><span id="toc67828572" name="toc67828572" class="odt-bookmark-anchor"></span>
+<span id="toc57014803" name="toc57014803" class="odt-bookmark-anchor"></span>
+<span id="toc18463288" name="toc18463288" class="odt-bookmark-anchor"></span>
+<span id="toc14772383" name="toc14772383" class="odt-bookmark-anchor"></span></p>
+<h3 id="1081-configuratie">10.8.1. <span style="color: #4f81bd">Configuratie</span></h3>
+<p>In de map <strong><em>&lt;Apache&gt;\conf</em></strong> bevinden zich de volgende bestanden: <em>httpd.conf, srm.conf, access.conf</em>. In de nieuwste versies van Apache zijn de drie bestanden samengevoegd in <em>httpd.conf</em>. We hebben de belangrijkste punten van dit configuratiebestand al besproken. In de volgende voorbeelden is de Apache-versie van EasyPhp gebruikt voor de tests en dus ook het bijbehorende configuratiebestand. Daarin is <em>DocumentRoot</em>, dat de root van de webpagina-structuur aangeeft<em>, e:\program files\easyphp\www</em>.</p>
+<p><span id="toc67828573" name="toc67828573" class="odt-bookmark-anchor"></span>
+<span id="toc57014804" name="toc57014804" class="odt-bookmark-anchor"></span>
+<span id="toc18463289" name="toc18463289" class="odt-bookmark-anchor"></span>
+<span id="toc14772384" name="toc14772384" class="odt-bookmark-anchor"></span></p>
+<h3 id="1082-link-php-apache">10.8.2. <span style="color: #4f81bd">Link PHP - Apache</span></h3>
+<p>Maak voor het testen het bestand <strong>intro.php</strong> aan met alleen de volgende regel:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a>&lt;? phpinfo() ?&gt;
+</code></pre></div>
+<p><em>en</em> plaats dit in de hoofdmap van de webpagina’s op de Apache-server (<em>DocumentRoot</em> hierboven). Roep de pagina URL <strong>http://localhost/intro.php</strong> op. Er zou een lijst met informatie moeten verschijnen:</p>
+<p><img src="images/100000000000028900000172D6AA302A.png" width="649" height="370" style="width:17.171cm;height:9.79cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028900000172D6AA302A.png" /></p>
+<p>Het volgende script PHP geeft de tijd weer. We zijn dit al eerder tegengekomen:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a>&lt;?
+<a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a>   // tijd: aantal milliseconden sinds 01/01/1970
+<a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a>   // &quot;weergaveformaat datum-tijd
+<a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a>   // d: dag in twee cijfers
+<a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a>   // m: maand (2 cijfers)
+<a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a>   // y: jaar (2 cijfers)
+<a id="__codelineno-56-7" name="__codelineno-56-7" href="#__codelineno-56-7"></a>   // H: uur 0,23
+<a id="__codelineno-56-8" name="__codelineno-56-8" href="#__codelineno-56-8"></a>   // i: minuten
+<a id="__codelineno-56-9" name="__codelineno-56-9" href="#__codelineno-56-9"></a>   // s: seconden
+<a id="__codelineno-56-10" name="__codelineno-56-10" href="#__codelineno-56-10"></a>  print &quot;Nous sommes le &quot; . date(&quot;d/m/y H:i:s&quot;,time());
+<a id="__codelineno-56-11" name="__codelineno-56-11" href="#__codelineno-56-11"></a>?&gt;
+</code></pre></div>
+<p>Laten we dit tekstbestand in de hoofdmap van de Apache-server (<em>DocumentRoot</em>) plaatsen en het de naam date.php geven. Laten we met een browser het bestand URL <strong>http://localhost/date.php</strong> opvragen. We krijgen dan de volgende pagina te zien:</p>
+<p><img src="images/10000000000000FF0000004C3C348E29.png" width="255" height="76" style="width:6.747cm;height:2.011cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FF0000004C3C348E29.png" /></p>
+<p><span id="toc67828574" name="toc67828574" class="odt-bookmark-anchor"></span>
+<span id="toc57014805" name="toc57014805" class="odt-bookmark-anchor"></span>
+<span id="toc18463290" name="toc18463290" class="odt-bookmark-anchor"></span>
+<span id="toc14772385" name="toc14772385" class="odt-bookmark-anchor"></span></p>
+<h3 id="1083-link-perl-apache">10.8.3. <span style="color: #4f81bd">Link PERL-APACHE</span></h3>
+<p>Dit wordt gerealiseerd via een regel in de vorm: <em>ScriptAlias /cgi-bin/ &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;</em> in het bestand <strong>&lt;apache&gt;\conf\httpd.conf</strong>. De syntaxis is     <strong><mark style="background-color: #ffe994">ScriptAlias /cgi-bin/ &quot;&lt;cgi-bin&gt;&quot;, </mark></strong>waarbij <strong>&lt;cgi-bin&gt;</strong> de map is waarin CGI-scripts kunnen worden geplaatst. CGI (Common Gateway Interface) is een standaard voor de communicatie tussen de WEB-server en applicaties. Een client vraagt de webserver om een dynamische pagina, c.a.d, een pagina die door een programma wordt gegenereerd. De server WEB moet dus een programma vragen om de pagina te genereren. CGI definieert de communicatie tussen de server en het programma, met name de wijze waarop informatie tussen deze twee entiteiten wordt overgedragen. Wijzig indien nodig de regel <em>ScriptAlias /cgi-bin/ &quot;&lt;cgi-bin&gt;&quot;</em> en start de Apache-server opnieuw op. Voer vervolgens de volgende test uit:</p>
+<ol>
+  <li>Schrijf het script:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>#!c:\perl\bin\perl.exe
+<a id="__codelineno-57-2" name="__codelineno-57-2" href="#__codelineno-57-2"></a>
+<a id="__codelineno-57-3" name="__codelineno-57-3" href="#__codelineno-57-3"></a># script PERL dat de tijd weergeeft
+<a id="__codelineno-57-4" name="__codelineno-57-4" href="#__codelineno-57-4"></a>
+<a id="__codelineno-57-5" name="__codelineno-57-5" href="#__codelineno-57-5"></a># modules
+<a id="__codelineno-57-6" name="__codelineno-57-6" href="#__codelineno-57-6"></a>use strict;
+<a id="__codelineno-57-7" name="__codelineno-57-7" href="#__codelineno-57-7"></a>
+<a id="__codelineno-57-8" name="__codelineno-57-8" href="#__codelineno-57-8"></a># programma
+<a id="__codelineno-57-9" name="__codelineno-57-9" href="#__codelineno-57-9"></a>my ($secondes,$minutes,$heure)=localtime(time);
+<a id="__codelineno-57-10" name="__codelineno-57-10" href="#__codelineno-57-10"></a>print <span class="err">&lt;</span><span class="p">&lt;</span><span class="nt">FINHTML</span>
+<a id="__codelineno-57-11" name="__codelineno-57-11" href="#__codelineno-57-11"></a><span class="na">Content-Type:</span> <span class="na">text</span><span class="err">/</span><span class="na">html</span>
+<a id="__codelineno-57-12" name="__codelineno-57-12" href="#__codelineno-57-12"></a>
+<a id="__codelineno-57-13" name="__codelineno-57-13" href="#__codelineno-57-13"></a><span class="err">&lt;</span><span class="na">html</span><span class="p">&gt;</span>
+<a id="__codelineno-57-14" name="__codelineno-57-14" href="#__codelineno-57-14"></a> <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-57-15" name="__codelineno-57-15" href="#__codelineno-57-15"></a>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>heure<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-57-16" name="__codelineno-57-16" href="#__codelineno-57-16"></a> <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-57-17" name="__codelineno-57-17" href="#__codelineno-57-17"></a> <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-57-18" name="__codelineno-57-18" href="#__codelineno-57-18"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Il est $heure:$minutes:$secondes<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<a id="__codelineno-57-19" name="__codelineno-57-19" href="#__codelineno-57-19"></a> <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-57-20" name="__codelineno-57-20" href="#__codelineno-57-20"></a>FINHTML
+<a id="__codelineno-57-21" name="__codelineno-57-21" href="#__codelineno-57-21"></a>;
+</code></pre></div>
+<ol>
+  <li>Plaats dit script in <i>&lt;cgi-bin&gt;\heure.pl</i>, waarbij <i>&lt;cgi-bin&gt; </i>de map is waarin CGI-scripts kunnen worden opgeslagen (zie <i>httpd.conf</i>). De eerste regel <i>#!c:\perl\bin\perl.exe </i>geeft het pad aan naar het uitvoerbare bestand <i>perl.exe</i>. Pas dit indien nodig aan.
+  </li>
+  <li>Start Apache op als dat nog niet is gebeurd
+  </li>
+  <li>Roep met een browser het bestand URL op via<i> http://localhost/cgi-bin/heure.pl</i>. Je krijgt dan de volgende pagina te zien:
+  </li>
+</ol>
+
+<p><img src="images/10000000000000E90000005AE3481F09.png" width="233" height="90" style="width:6.165cm;height:2.381cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E90000005AE3481F09.png" /></p>
+<p><span id="toc67828575" name="toc67828575" class="odt-bookmark-anchor"></span>
+<span id="toc57014806" name="toc57014806" class="odt-bookmark-anchor"></span>
+<span id="toc18463291" name="toc18463291" class="odt-bookmark-anchor"></span>
+<span id="toc14772386" name="toc14772386" class="odt-bookmark-anchor"></span></p>
+<h2 id="109-de-server-pws">10.9. <span style="color: #4f81bd">De server PWS</span></h2>
+<p><span id="toc67828576" name="toc67828576" class="odt-bookmark-anchor"></span>
+<span id="toc57014807" name="toc57014807" class="odt-bookmark-anchor"></span>
+<span id="toc18463292" name="toc18463292" class="odt-bookmark-anchor"></span>
+<span id="toc14772387" name="toc14772387" class="odt-bookmark-anchor"></span></p>
+<h3 id="1091-installatie-van-t">10.9.1. <span style="color: #4f81bd">Installatie van t</span></h3>
+<p>De server PWS (Personal Web Server) is een persoonlijke versie van de server IIS (Internet Information Server) van Microsoft. Deze laatste is beschikbaar op NT- en 2000-computers. Op Win9x-computers is PWS normaal gesproken beschikbaar via het installatiepakket van Internet Explorer. Het wordt echter niet standaard geïnstalleerd. U moet een aangepaste installatie van IE uitvoeren en aangeven dat PWS moet worden geïnstalleerd. Het is overigens ook beschikbaar in het <em>NT 4.0 Option Pack voor Windows 95</em>.</p>
+<p><span id="toc67828577" name="toc67828577" class="odt-bookmark-anchor"></span>
+<span id="toc57014808" name="toc57014808" class="odt-bookmark-anchor"></span>
+<span id="toc18463293" name="toc18463293" class="odt-bookmark-anchor"></span>
+<span id="toc14772388" name="toc14772388" class="odt-bookmark-anchor"></span></p>
+<h3 id="1092-eerste-tests">10.9.2. <span style="color: #4f81bd">Eerste tests</span></h3>
+<p>De basismap voor de webpagina’s van de server PWS is <em>drive:\inetpub\wwwroot</em>, waarbij <em>drive</em> de schijf is waarop u PWS hebt geïnstalleerd. We gaan er hierna vanuit dat dit station D is. De URL <em>http://machine/rep1/page1.html</em> komt dus overeen met het bestand <em>d:\inetpub\wwwroot\rep1\page1.html</em>. De server PWS interpreteert elk bestand met de extensie <strong>.asp</strong> (Active Server Pages) als een script dat hij moet uitvoeren om een pagina HTML te genereren. PWS werkt standaard op poort 80. De Apache-webserver ook... U moet Apache dus stoppen om met PWS te kunnen werken als u beide servers hebt. De andere oplossing is om Apache zo te configureren dat het op een andere poort draait. In het Apache-configuratiebestand [httpd.conf] vervangt u de regel <mark style="background-color: #ffe994">Port 80 </mark>door <mark style="background-color: #ffe994">Port 81</mark>. Apache draait dan voortaan op poort 81 en kan tegelijkertijd met PWS worden gebruikt. Als PWS is gestart en je de URL URL http://localhost opvraagt, krijg je een pagina die er ongeveer zo uitziet:</p>
+<p><img src="images/10000000000001F3000000D2F165A6EC.png" width="499" height="210" style="width:13.203cm;height:5.556cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F3000000D2F165A6EC.png" /></p>
+<p><span id="toc67828578" name="toc67828578" class="odt-bookmark-anchor"></span>
+<span id="toc57014809" name="toc57014809" class="odt-bookmark-anchor"></span>
+<span id="toc18463294" name="toc18463294" class="odt-bookmark-anchor"></span>
+<span id="toc14772389" name="toc14772389" class="odt-bookmark-anchor"></span></p>
+<h3 id="1093-link-php-pws">10.9.3. <span style="color: #4f81bd">Link PHP - PWS</span></h3>
+<ol>
+  <li>Hieronder vindt u een <b>.reg-bestand </b>om het register aan te passen. Dubbelklik op dit bestand om het register te wijzigen. Hier bevindt de benodigde <i>dll </i>zich in <i>d:\php4 </i>samen met het uitvoerbare PHP-bestand. Pas dit indien nodig aan. De \-tekens moeten in het pad naar de DLL worden verdubbeld.
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>REGEDIT4
+<a id="__codelineno-58-2" name="__codelineno-58-2" href="#__codelineno-58-2"></a>
+<a id="__codelineno-58-3" name="__codelineno-58-3" href="#__codelineno-58-3"></a>[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\w3svc\parameters\Script Map]
+<a id="__codelineno-58-4" name="__codelineno-58-4" href="#__codelineno-58-4"></a>&quot;.php&quot;=&quot;d:\\php4\\php4isapi.dll&quot;
+</code></pre></div>
+<ol>
+  <li>Start de machine opnieuw op zodat de wijziging in het register wordt doorgevoerd.
+  </li>
+</ol>
+
+<ol>
+  <li>Maak een <b>php</b>-map aan in <i>d:\inetpub\wwwroot</i>, de hoofdmap van de server PWS. Activeer vervolgens PWS en ga naar het tabblad &#x27;Geavanceerd&#x27;. Klik op de knop ‘Toevoegen’ om een virtuele map aan te maken:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a>Répertoire/Parcourir : d:\inetpub\wwwroot\php
+<a id="__codelineno-59-2" name="__codelineno-59-2" href="#__codelineno-59-2"></a>Alias : php
+<a id="__codelineno-59-3" name="__codelineno-59-3" href="#__codelineno-59-3"></a>Cocher la case exécuter.
+</code></pre></div>
+<ol>
+  <li>Bevestig alles en start PWS opnieuw op. Plaats in <i>d:\inetpub\wwwroot\php </i>het bestand <b>intro.php </b>met uitsluitend de volgende regel:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a>&lt;? phpinfo() ?&gt;
+</code></pre></div>
+<ol>
+  <li>Vraag de server PWS om het bestand URL<i> http://localhost/php/intro.php</i>. U zou nu de lijst met PHP-informatie moeten zien die al met Apache wordt weergegeven.
+  </li>
+</ol>
+
+<p><span id="toc67828579" name="toc67828579" class="odt-bookmark-anchor"></span>
+<span id="toc57014810" name="toc57014810" class="odt-bookmark-anchor"></span>
+<span id="toc18463295" name="toc18463295" class="odt-bookmark-anchor"></span>
+<span id="toc14772390" name="toc14772390" class="odt-bookmark-anchor"></span></p>
+<h2 id="1010-tomcat-java-servlets-en-jsp-paginas-java-server-pages">10.10. <span style="color: #4f81bd">Tomcat: Java-servlets en JSP-pagina’s (Java Server Pages)</span></h2>
+<p>Tomcat is een webserver waarmee HTML-pagina’s kunnen worden gegenereerd met behulp van servlets (Java-programma’s die door de webserver worden uitgevoerd) of JSP-pagina’s (Java Server Pages), pagina’s waarin Java-code en HTML-code worden gecombineerd. Dit is het equivalent van de ASP-pagina’s (Active Server Pages) van de IIS/PWS-server van Microsoft, waarbij VBScript-code of JavaScript wordt gecombineerd met HTML-code.</p>
+<p><span id="toc67828580" name="toc67828580" class="odt-bookmark-anchor"></span>
+<span id="toc57014811" name="toc57014811" class="odt-bookmark-anchor"></span>
+<span id="toc18463296" name="toc18463296" class="odt-bookmark-anchor"></span>
+<span id="toc14772391" name="toc14772391" class="odt-bookmark-anchor"></span></p>
+<h3 id="10101-installatie">10.10.1. <span style="color: #4f81bd">Installatie</span></h3>
+<p>Tomcat is beschikbaar op de URL: <strong>http://jakarta.apache.org.</strong>  Je downloadt een .exe-installatiebestand. Wanneer je dit programma start, geeft het eerst aan welke JDK het gaat gebruiken. Tomcat heeft namelijk een JDK nodig om te installeren en vervolgens de Java-servlets te compileren en uit te voeren. U moet dus een Java-JDK hebben geïnstalleerd voordat u Tomcat installeert. De meest recente JDK wordt aanbevolen. De installatie maakt een &lt;tomcat&gt;-mappenstructuur aan:</p>
+<p><img src="images/10000000000000AC000000AA46B5972C.png" width="172" height="170" style="width:4.551cm;height:4.498cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000AC000000AA46B5972C.png" /></p>
+<p>Dit houdt simpelweg in dat u dit archief in een map uitpakt. Kies een map waarvan het pad alleen namen zonder spaties bevat (bijvoorbeeld niet &quot;Program Files&quot;), omdat er een bug zit in het installatieproces van Tomcat. Kies bijvoorbeeld C:\tomcat of D:\tomcat. Laten we deze map <strong>&lt;tomcat&gt;</strong> noemen. Daarin bevindt zich een map met de naam <strong>jakarta-tomcat</strong> en daarin de volgende mapstructuur:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-61-1" name="__codelineno-61-1" href="#__codelineno-61-1"></a>LOGS           &lt;REP&gt;        15/11/00   9:04 logs
+<a id="__codelineno-61-2" name="__codelineno-61-2" href="#__codelineno-61-2"></a>LICENSE              2 876  18/04/00  15:56 LICENSE
+<a id="__codelineno-61-3" name="__codelineno-61-3" href="#__codelineno-61-3"></a>CONF           &lt;REP&gt;        15/11/00   8:53 conf
+<a id="__codelineno-61-4" name="__codelineno-61-4" href="#__codelineno-61-4"></a>DOC            &lt;REP&gt;        15/11/00   8:53 doc
+<a id="__codelineno-61-5" name="__codelineno-61-5" href="#__codelineno-61-5"></a>LIB            &lt;REP&gt;        15/11/00   8:53 lib
+<a id="__codelineno-61-6" name="__codelineno-61-6" href="#__codelineno-61-6"></a>SRC            &lt;REP&gt;        15/11/00   8:53 src
+<a id="__codelineno-61-7" name="__codelineno-61-7" href="#__codelineno-61-7"></a>WEBAPPS        &lt;REP&gt;        15/11/00   8:53 webapps
+<a id="__codelineno-61-8" name="__codelineno-61-8" href="#__codelineno-61-8"></a>BIN            &lt;REP&gt;        15/11/00   8:53 bin
+<a id="__codelineno-61-9" name="__codelineno-61-9" href="#__codelineno-61-9"></a>WORK           &lt;REP&gt;        15/11/00   9:04 work
+</code></pre></div>
+<p><span id="toc67828581" name="toc67828581" class="odt-bookmark-anchor"></span>
+<span id="toc57014812" name="toc57014812" class="odt-bookmark-anchor"></span>
+<span id="toc18463297" name="toc18463297" class="odt-bookmark-anchor"></span>
+<span id="toc14772392" name="toc14772392" class="odt-bookmark-anchor"></span></p>
+<h3 id="10102-de-tomcat-webserver-startenstoppen">10.10.2. <span style="color: #4f81bd">De Tomcat-webserver starten/stoppen</span></h3>
+<p>Tomcat is een webserver, net als Apache of PWS. Om het programma te starten, zijn er snelkoppelingen beschikbaar in het programmamenu:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a>Start Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om Tomcat te starten</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a>Stop Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om Tomcat te stoppen</div></td></tr></table>
+
+<p>Wanneer je Tomcat start, verschijnt er een DOS-venster met de volgende inhoud:</p>
+<p><img src="images/10000000000001300000006238751BC5.png" width="304" height="98" style="width:8.043cm;height:2.593cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001300000006238751BC5.png" /></p>
+<p>Je kunt dit DOS-venster minimaliseren. Het blijft zichtbaar zolang Tomcat actief is. Vervolgens kun je de eerste tests uitvoeren. De Tomcat-webserver draait op poort 8080. Zodra Tomcat is gestart, open je een webbrowser en ga je naar <strong>http://localhost:8080</strong>. Je zou de volgende pagina moeten zien:</p>
+<p><img src="images/10000000000001930000011E74DBF1C6.png" width="403" height="286" style="width:10.663cm;height:7.567cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001930000011E74DBF1C6.png" /></p>
+<p>Volg de link <strong>‘Servlet Examples</strong>’:</p>
+<p><img src="images/10000000000002750000009DD0BB5A7B.png" width="604" height="151" style="width:15.991cm;height:3.992cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002750000009DD0BB5A7B.png" /></p>
+<p>Klik op de link <em>Execute</em> van <em>RequestParameters</em> en vervolgens op die van <em>Source</em>. Zo krijgt u een eerste indruk van wat een Java-servlet is. U kunt hetzelfde doen met de links op de pagina&#x27;s JSP.</p>
+<p>Om Tomcat te stoppen, gebruik je de link <em>‘Stop Tomcat’</em> in het programmamenu.</p>
+<p><span id="toc67828582" name="toc67828582" class="odt-bookmark-anchor"></span>
+<span id="toc57014813" name="toc57014813" class="odt-bookmark-anchor"></span>
+<span id="toc18463298" name="toc18463298" class="odt-bookmark-anchor"></span>
+<span id="toc14772393" name="toc14772393" class="odt-bookmark-anchor"></span></p>
+<h2 id="1011-jbuilder">10.11. <span style="color: #4f81bd"><strong>Jbuilder</strong></span></h2>
+<p>JBuilder is een ontwikkelomgeving voor Java-toepassingen. Voor het bouwen van Java-servlets zonder grafische interfaces is zo’n omgeving niet strikt noodzakelijk. Een teksteditor en een JDK volstaan. Alleen biedt JBuilder enkele extra voordelen ten opzichte van de vorige methode:</p>
+<ul>
+  <li>gemak bij het debuggen: de compiler geeft aan welke regels in een programma fouten bevatten en het is eenvoudig om daar naartoe te gaan
+  </li>
+  <li>codesuggesties: wanneer je een Java-object gebruikt, geeft JBuilder direct de lijst met eigenschappen en methoden ervan weer. Dit is erg handig, aangezien de meeste Java-objecten zeer veel eigenschappen en methoden hebben die moeilijk te onthouden zijn.
+  </li>
+</ul>
+
+<p>JBuilder is te vinden op de website <strong>http://www.borland.com/jbuilder</strong>. Je moet een formulier invullen om de software te verkrijgen. Een activeringscode wordt per e-mail verzonden. Om JBuilder 7 te installeren, is bijvoorbeeld als volgt te werk gegaan:</p>
+<ul>
+  <li>er werden drie zip-bestanden gedownload: voor de applicatie, voor de documentatie en voor de voorbeelden. Elk van deze zip-bestanden heeft een aparte link op de website van JBuilder.
+  </li>
+  <li>Eerst werd de applicatie geïnstalleerd, daarna de documentatie en ten slotte de voorbeelden
+  </li>
+  <li>Wanneer u de applicatie voor het eerst start, wordt om een activeringscode gevraagd: dit is de code die u per e-mail hebt ontvangen. In versie 7 bestaat deze code in feite uit een volledig tekstbestand dat u bijvoorbeeld in de installatiemap van JB7 kunt plaatsen. Op het moment dat om de sleutel wordt gevraagd, wijst u het betreffende bestand aan. Zodra dit is gebeurd, wordt de sleutel niet meer gevraagd.
+  </li>
+</ul>
+
+<p>Er zijn enkele nuttige instellingen die u moet uitvoeren als u JBuilder wilt gebruiken om Java-servlets te bouwen. De zogenaamde ‘Jbuilder Personal’-versie is namelijk een afgeslankte versie die met name niet alle klassen bevat die nodig zijn voor webontwikkeling in Java. Je kunt ervoor zorgen dat JBuilder gebruikmaakt van de klassenbibliotheken die door Tomcat worden geleverd. Dit doe je als volgt:</p>
+<ul>
+  <li>start JBuilder
+  </li>
+</ul>
+
+<p><img src="images/1000000000000336000000C712E719CB.png" width="680" height="165" style="width:17.979cm;height:4.353cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000336000000C712E719CB.png" /></p>
+<ul>
+  <li>schakel de optie <i>Tools/Configure JDKs </i>in
+  </li>
+</ul>
+
+<p><img src="images/1000000000000348000000FC3E5ED2E5.png" width="680" height="204" style="width:17.979cm;height:5.398cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000348000000FC3E5ED2E5.png" /></p>
+<p>In het gedeelte <em>JDK Settings</em> hierboven staat normaal gesproken in het veld <em>Name</em> een JDK 1.3.1. Als u een nieuwere versie van JDK hebt, gebruik dan de knop <em>Change</em> om de installatiemap van deze versie aan te geven. Hierboven is de map <em>E:\Program Files\jdk14</em> aangewezen, waarin een JDK 1.4 was geïnstalleerd. Voortaan zal JBuilder deze JDK gebruiken voor zijn compilaties en uitvoeringen. In het gedeelte (Class, Source, Documentation) staat de lijst met alle klassenbibliotheken die door JBuilder zullen worden doorzocht, in dit geval de klassen van JDK 1.4. De klassen hiervan zijn niet voldoende om webontwikkeling in Java te doen. Om andere klassenbibliotheken toe te voegen, gebruik je de knop <em>Add</em> en selecteer je de extra <em>.jar-</em>bestanden die je wilt gebruiken. De .jar-bestanden zijn klassenbibliotheken. Tomcat 4.x bevat alle klassenbibliotheken die nodig zijn voor webontwikkeling. Deze bevinden zich in <em>&lt;tomcat&gt;\common\lib,</em> waarbij <em>&lt;tomcat&gt;</em> de installatiemap van Tomcat is:</p>
+<p><img src="images/100000000000028D0000010D9D0A86D8.png" width="653" height="269" style="width:17.277cm;height:7.117cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028D0000010D9D0A86D8.png" /></p>
+<p>Met de knop <em>Add</em> voegen we deze bibliotheken één voor één toe aan de lijst met bibliotheken die door JBuilder worden doorzocht:</p>
+<p><img src="images/100000000000021700000114277D4A9F.png" width="535" height="276" style="width:14.155cm;height:7.303cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021700000114277D4A9F.png" /></p>
+<p>Vanaf nu kunnen we Java-programma&#x27;s compileren die voldoen aan de norm J2EE, met name Java-servlets. JBuilder dient alleen voor het compileren; de uitvoering wordt later verzorgd door Tomcat volgens de procedures die in de cursus worden uitgelegd.</p>
+<p><span id="toc67828583" name="toc67828583" class="odt-bookmark-anchor"></span></p>
+<h2 id="1012-de-cassini-webserver">10.12. <span style="color: #4f81bd">De Cassini-webserver</span></h2>
+<p>Om met het .NET-platform van Microsoft te werken, kan men de Cassini-webserver gebruiken. Deze is beschikbaar via een ander product, genaamd [WebMatrix], een gratis webontwikkelomgeving voor .NET-platforms, beschikbaar via de url: </p>
+<p><img src="images/100000000000027700000130BF83E1F5.png" width="631" height="304" style="width:16.695cm;height:8.043cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000027700000130BF83E1F5.png" /></p>
+<p>We volgen de installatieprocedure van het product nauwkeurig:</p>
+<ul>
+  <li>het .NET-platform (versie 1.1 van maart 2004) downloaden en installeren
+  </li>
+  <li>WebMatrix downloaden en installeren
+  </li>
+  <li>MSDE (Microsoft Data Engine) downloaden en installeren; dit is een beperkte versie van SQL Server.
+  </li>
+</ul>
+
+<p>Zodra de installatie is voltooid, is het product [WebMatrix] beschikbaar in de geïnstalleerde programma’s:</p>
+<p><img src="images/1000000000000196000000573DB796C0.png" width="406" height="87" style="width:10.742cm;height:2.302cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000196000000573DB796C0.png" /></p>
+<p>De link [ASP.NET] Web Matrix start de ontwikkeling van IDE ASP.NET:</p>
+<p><img src="images/100000000000022E00000197561B2721.png" width="558" height="407" style="width:14.764cm;height:10.769cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022E00000197561B2721.png" /></p>
+<p>De link [Class Browser] start een tool voor het verkennen van klassen .NET:</p>
+<p><img src="images/1000000000000207000000C4C12F91AA.png" width="519" height="196" style="width:13.732cm;height:5.186cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000207000000C4C12F91AA.png" /></p>
+<p>Om de installatie te testen, starten we [WebMatrix]:</p>
+<p>4231</p>
+<p><img src="images/1000000000000207000001C06E62C4DC.png" width="519" height="448" style="width:13.732cm;height:11.853cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000207000001C06E62C4DC.png" /></p>
+<p>Bij de eerste keer opstarten vraagt [WebMatrix] naar de kenmerken van de nieuwe projet.C; dit is de standaardconfiguratie. We kunnen het zo instellen dat dit dialoogvenster bij het opstarten niet verschijnt. Dit bereiken we met de optie [File/New File]. Met [WebMatrix] kunt u sjablonen voor verschillende webtoepassingen maken. Hierboven hebben we met (1) aangegeven dat we een [ASP.ET Page]-toepassing wilden maken, namelijk een webpagina. Met (2) geven we de map aan waarin deze webpagina zal worden geplaatst. In (3) geven we de naam van de pagina op. Deze moet de extensie .aspx hebben. Ten slotte geven we in (4) aan dat we met de taal VB.NET willen werken; [WebMatrix] ondersteunt overigens ook de talen C# en J#.</p>
+<p>Zodra dit is gebeurd, toont [WebMatrix] een bewerkingspagina voor het bestand [demo1.aspx]. Daar plaatsen we de volgende code:</p>
+<p><img src="images/100000000000012D00000079AF7637E9.png" width="301" height="121" style="width:7.964cm;height:3.201cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D00000079AF7637E9.png" /></p>
+<ul>
+  <li>Op het tabblad [Design] kun je de webpagina ‘ontwerpen’ die je wilt bouwen. Dit werkt net zoals bij een IDE voor het bouwen van Windows-applicaties.
+  </li>
+  <li>Het grafische ontwerp van de webpagina in [Design] genereert HTML-code in het tabblad [HTML]
+  </li>
+  <li>De webpagina kan besturingselementen bevatten die gebeurtenissen genereren waarop moet worden gereageerd, bijvoorbeeld een knop. Deze gebeurtenissen worden afgehandeld door VB.NET-code die in het tabblad [Code] wordt geplaatst
+  </li>
+  <li>uiteindelijk is het bestand demo1.aspx een tekstbestand waarin code HTML en code VB.NET zijn samengevoegd, het resultaat van het grafische ontwerp dat is gemaakt in [Design], de code HTML die handmatig is toegevoegd in [HTML] en de code VB.NET die in [Code] is geplaatst. Het volledige bestand is beschikbaar op het tabblad [All].
+  </li>
+  <li>Een ervaren ASP.ET-ontwikkelaar kan het bestand demo1.aspx rechtstreeks met een teksteditor samenstellen zonder hulp van IDE.
+  </li>
+</ul>
+
+<p>Laten we de optie [All] selecteren. We zien dat [WebMatrix] al code heeft gegenereerd:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a><span class="err">&lt;</span>%@ Page Language=&quot;VB&quot; %&gt;
+<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-64-3" name="__codelineno-64-3" href="#__codelineno-64-3"></a>
+<a id="__codelineno-64-4" name="__codelineno-64-4" href="#__codelineno-64-4"></a><span class="w">    </span><span class="s1">&#39; Pagina-code hier invoegen</span>
+<a id="__codelineno-64-5" name="__codelineno-64-5" href="#__codelineno-64-5"></a><span class="s1">    &#39;</span>
+<a id="__codelineno-64-6" name="__codelineno-64-6" href="#__codelineno-64-6"></a>
+<a id="__codelineno-64-7" name="__codelineno-64-7" href="#__codelineno-64-7"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-64-8" name="__codelineno-64-8" href="#__codelineno-64-8"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-64-9" name="__codelineno-64-9" href="#__codelineno-64-9"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-64-10" name="__codelineno-64-10" href="#__codelineno-64-10"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-64-11" name="__codelineno-64-11" href="#__codelineno-64-11"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-64-12" name="__codelineno-64-12" href="#__codelineno-64-12"></a>    <span class="p">&lt;</span><span class="nt">form</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-64-13" name="__codelineno-64-13" href="#__codelineno-64-13"></a>        <span class="cm">&lt;!-- Voeg hier inhoud in --&gt;</span>
+<a id="__codelineno-64-14" name="__codelineno-64-14" href="#__codelineno-64-14"></a>    <span class="p">&lt;/</span><span class="nt">form</span><span class="p">&gt;</span>
+<a id="__codelineno-64-15" name="__codelineno-64-15" href="#__codelineno-64-15"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-64-16" name="__codelineno-64-16" href="#__codelineno-64-16"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>We gaan hier niet proberen deze code uit te leggen. We zetten hem als volgt om:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-65-2" name="__codelineno-65-2" href="#__codelineno-65-2"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-65-3" name="__codelineno-65-3" href="#__codelineno-65-3"></a>    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Démo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-65-4" name="__codelineno-65-4" href="#__codelineno-65-4"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-65-5" name="__codelineno-65-5" href="#__codelineno-65-5"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-65-6" name="__codelineno-65-6" href="#__codelineno-65-6"></a>    Il est <span class="err">&lt;</span>% =Date.Now.ToString(&quot;hh:mm:ss&quot;) %&gt;
+<a id="__codelineno-65-7" name="__codelineno-65-7" href="#__codelineno-65-7"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-65-8" name="__codelineno-65-8" href="#__codelineno-65-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>De bovenstaande code is een combinatie van HTML en VB.NET. Deze is tussen de tags &lt;% ... %&gt; geplaatst. Om deze code uit te voeren, gebruiken we de optie [View/Start]. [WebMatrix] start vervolgens de Cassini-webserver op als deze nog niet is gestart </p>
+<p><img src="images/10000000000001BE0000012C81C4137D.png" width="446" height="300" style="width:11.8cm;height:7.938cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BE0000012C81C4137D.png" /></p>
+<p>We kunnen de standaardwaarden in dit dialoogvenster accepteren en de optie [Start] kiezen. De webserver is nu actief. [WebMatrix] start vervolgens de standaardbrowser van de computer waarop het programma draait en roept de pagina URL http://localhost:8080/demo1.aspx op:</p>
+<p><img src="images/10000000000001D60000006273BDCF3F.png" width="470" height="98" style="width:12.435cm;height:2.593cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D60000006273BDCF3F.png" /></p>
+<p>Het is mogelijk om de Cassini-server buiten [WebMatrix] te gebruiken. Het uitvoerbare bestand van de server bevindt zich in &lt;WebMatrix&gt;\&lt;versie&gt;\WebServer.exe, waarbij &lt;WebMatrix&gt; de installatiemap van [WebMatrix] is en &lt;versie&gt; het versienummer:</p>
+<p><img src="images/10000000000001750000011B3CCCC791.png" width="373" height="283" style="width:9.869cm;height:7.488cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001750000011B3CCCC791.png" /></p>
+<p>Laten we een DOS-venster openen en naar de map van de Cassini-server gaan:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;dir
+<a id="__codelineno-66-2" name="__codelineno-66-2" href="#__codelineno-66-2"></a>...
+<a id="__codelineno-66-3" name="__codelineno-66-3" href="#__codelineno-66-3"></a>29/05/2003  11:00               53 248 WebServer.exe
+<a id="__codelineno-66-4" name="__codelineno-66-4" href="#__codelineno-66-4"></a>...
+</code></pre></div>
+<p>Laten we [WebServer.exe] zonder parameters starten:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver
+</code></pre></div>
+<p>We krijgen een helpvenster te zien:</p>
+<p><img src="images/10000000000001E20000014D867BCBA8.png" width="482" height="333" style="width:12.753cm;height:8.811cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E20000014D867BCBA8.png" /></p>
+<p>De applicatie [WebServer], ook wel de Cassini-webserver genoemd, ondersteunt drie parameters:</p>
+<ul>
+  <li><b>/port</b>: poortnummer van de webservice. Dit kan willekeurig zijn. Standaard is de waarde 80
+  </li>
+  <li><b>/path</b>: het fysieke pad naar een map op de schijf
+  </li>
+  <li><b>/vpath</b>: virtuele map die aan de voorgaande fysieke map is gekoppeld. Let erop dat de syntaxis niet /path=pad is, maar /vpath:pad, in tegenstelling tot wat in het bovenstaande helpvenster staat.
+  </li>
+</ul>
+
+<p>Laten we het bestand [demo1.aspx] in de volgende map plaatsen: </p>
+<p><img src="images/100000000000014A0000004F293092FD.png" width="330" height="79" style="width:8.731cm;height:2.09cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014A0000004F293092FD.png" /></p>
+<p>Laten we aan de fysieke map [d:\data\devel\webmatrix] de virtuele map [/webmatrix] koppelen. De webserver kan als volgt worden gestart:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-68-1" name="__codelineno-68-1" href="#__codelineno-68-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver /port:100 /path:&quot;d:\data\devel\webmatrix&quot; /vpath:&quot;/webmatrix&quot;
+</code></pre></div>
+<p>De Cassini-server is nu actief en het pictogram verschijnt in de taakbalk. Als je erop dubbelklikt:</p>
+<p><img src="images/10000000000001A8000000DF096B245B.png" width="424" height="223" style="width:11.218cm;height:5.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000DF096B245B.png" /></p>
+<p>Ziet u de instellingen voor het opstarten van de server. Je hebt ook de mogelijkheid om [Stop] te stoppen of de webserver [Restart] opnieuw te starten. Als je op de link [Root URL] klikt, krijg je de root van de webstructuur van de server te zien in een browser:</p>
+<p><img src="images/10000000000001C3000000E9014D2A3A.png" width="451" height="233" style="width:11.933cm;height:6.165cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C3000000E9014D2A3A.png" /></p>
+<p>Laten we de link [demos] volgen:</p>
+<p><img src="images/10000000000001D6000000E22471000D.png" width="470" height="226" style="width:12.435cm;height:5.98cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D6000000E22471000D.png" /></p>
+<p>en vervolgens de link [demo1.aspx]:</p>
+<p><img src="images/1000000000000219000000849C35A808.png" width="537" height="132" style="width:14.208cm;height:3.493cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000219000000849C35A808.png" /></p>
+<p>We zien dus dat als de fysieke map P=[d:\data\devel\webmatrix] is gekoppeld aan de virtuele map V=[/webmatrix] en de server op poort 100 draait, dan is de webpagina [demo1.aspx], die zich fysiek in [P\demos] bevindt, lokaal toegankelijk via URL en [http://localhost:100/V/demos/demo1.aspx].</p>
+<p>We hebben in dit specifieke geval aangetoond dat de webontwikkeling van ASP.NET kan worden uitgevoerd met een eenvoudige teksteditor voor het schrijven van webpagina’s en de Cassini-webserver om deze te testen. Dit geldt ongeacht de complexiteit van de applicatie. De IDE [WebMatrix] biedt weliswaar enkele voordelen bij de ontwikkeling, maar niet veel. Een tool als Visual Studio.NET presteert veel beter, maar het is een commercieel product.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Deze cursus-tutorial, geschreven door <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld volgens de voorwaarden van de
+        <em>Creative Commons-licentie Naamsvermelding – Geen commercieel gebruik –
+        Gelijk delen 3.0 ongewijzigd</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>

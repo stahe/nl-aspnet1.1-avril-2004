@@ -1,0 +1,1216 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Webontwikkeling met ASP.NET 1.1">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/nl-aspnet1.1-avril-2004/inleiding-tot-webontwikkeling--aspnet.html">
+      
+      
+        <link rel="prev" href="de-basis.html">
+      
+      
+        <link rel="next" href="de-basisprincipes-van-de-ontwikkeling-aspnet.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>3. Inleiding tot webontwikkeling ASP.NET - Webontwikkeling met ASP.NET 1.1</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Webontwikkeling met ASP.NET 1.1";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-inleiding-tot-webontwikkeling-aspnet" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Webontwikkeling met ASP.NET 1.1" class="md-header__button md-logo" aria-label="Webontwikkeling met ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Webontwikkeling met ASP.NET 1.1
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Inleiding tot webontwikkeling  ASP.NET
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/nl-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Webontwikkeling met ASP.NET 1.1" class="md-nav__button md-logo" aria-label="Webontwikkeling met ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Webontwikkeling met ASP.NET 1.1
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/nl-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WelKom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="inleiding.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-basis.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. De basis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Inleiding tot webontwikkeling  ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="inleiding-tot-webontwikkeling--aspnet.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Inleiding tot webontwikkeling  ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Introduction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-de-hulpmiddelen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. De hulpmiddelen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-eerste-voorbeelden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Eerste voorbeelden
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.3. Eerste voorbeelden">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#331-basisvoorbeeld-variant-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.1. Basisvoorbeeld – variant 1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#332-basisvoorbeeld-variant-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.2. Basisvoorbeeld – variant 2
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#333-basisvoorbeeld-variant-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.3. Basisvoorbeeld – variant 3
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#334-basisvoorbeeld-variant-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.4. Basisvoorbeeld - variant 4
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#335-basisvoorbeeld-variant-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.5. Basisvoorbeeld - variant 5
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#336-basisvoorbeeld-variant-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.6. Basisvoorbeeld - variant 6
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#337-conclusie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.7. Conclusie
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-basisprincipes-van-de-ontwikkeling-aspnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De basisprincipes van de ontwikkeling ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="beheer-van-de-gebruikersinterface.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Beheer van de gebruikersinterface
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="voorbeelden.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Voorbeelden
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="servercomponenten-asp---1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Servercomponenten ASP - 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="servercomponenten-asp---2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Servercomponenten ASP - 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="servercomponenten-asp---3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Servercomponenten ASP - 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bijlagen---tools-voor-webontwikkeling.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Bijlagen – Tools voor webontwikkeling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="toc69180137" name="toc69180137" class="odt-bookmark-anchor"></span>
+<span id="toc69179879" name="toc69179879" class="odt-bookmark-anchor"></span>
+<span id="toc57014748" name="toc57014748" class="odt-bookmark-anchor"></span></p>
+<h1 id="3-inleiding-tot-webontwikkeling-aspnet">3. <span style="color: #365f91">Inleiding tot webontwikkeling  ASP.NET</span></h1>
+<p><span id="toc69180138" name="toc69180138" class="odt-bookmark-anchor"></span>
+<span id="toc69179880" name="toc69179880" class="odt-bookmark-anchor"></span></p>
+<h2 id="31-introduction">3.1. <span style="color: #4f81bd">Introduction</span></h2>
+<p>In het vorige hoofdstuk zijn de principes van webontwikkeling besproken die onafhankelijk zijn van de gebruikte programmeertaal. Momenteel domineren drie technologieën de markt voor webontwikkeling:</p>
+<ul>
+  <li>J2EE, een Java-ontwikkelingsplatform. In combinatie met de Struts-technologie, die op verschillende applicatieservers is geïnstalleerd, wordt het J2EE-platform voornamelijk gebruikt in grote projecten. Vanwege de gebruikte taal – Java – kan een J2EE-applicatie draaien op de belangrijkste besturingssystemen (Windows, Unix, Linux, Mac OS, ...)
+  </li>
+  <li>PHP is een geïnterpreteerde taal die eveneens onafhankelijk is van het besturingssysteem. In tegenstelling tot Java is het geen objectgeoriënteerde taal. De versie PHP5 zou echter objecten in de taal moeten introduceren. PHP is eenvoudig te gebruiken en wordt op grote schaal ingezet in kleine en middelgrote projecten. 
+  </li>
+  <li>ASP.NET is een technologie die alleen werkt op Windows-computers met het .NET-platform (XP, 2000, 2003, ...). Als ontwikkeltaal kan elke taal worden gebruikt die compatibel is met .NET en c.a.d. Er zijn er meer dan tien, te beginnen met de talen van Microsoft (C#, VB.NET, J#), Delphi van Borland, Perl, Python, ...
+  </li>
+</ul>
+
+<p>In het vorige hoofdstuk zijn korte voorbeelden gegeven voor elk van deze drie technologieën. Dit document richt zich op webontwikkeling met de taal ASP.NET. We gaan ervan uit dat deze taal bekend is. Dit is een belangrijk punt. We richten ons hier uitsluitend op het gebruik ervan in de context van webontwikkeling. Laten we dit punt verder toelichten aan de hand van de MVC-methodologie voor webontwikkeling.</p>
+<p>Een webapplicatie die voldoet aan het MVC-model zal als volgt worden opgebouwd:</p>
+<p><img src="images/1000000000000540000000F4AC812973.png" width="672" height="122" style="width:17.78cm;height:3.228cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000540000000F4AC812973.png" /></p>
+<p>Een dergelijke architectuur, ook wel 3-tier of 3-lagenarchitectuur genoemd, streeft ernaar het MVC-model (Model View Controller) te volgen:</p>
+<ul>
+  <li>de gebruikersinterface is de V (de weergave)
+  </li>
+  <li>de applicatielogica is de C (de controller)
+  </li>
+  <li>de gegevensbronnen vormen de M (het model)
+  </li>
+</ul>
+
+<p><strong>De gebruikersinterface</strong> is vaak een webbrowser, maar het kan ook een stand-alone applicatie zijn die via het netwerk verzoeken naar de webservice stuurt en de resultaten die deze terugstuurt, opmaakt. De <strong>applicatielogica</strong> bestaat uit scripts die de verzoeken van de gebruiker verwerken. <strong>De gegevensbron</strong> is vaak een database, maar het kunnen ook eenvoudige platte bestanden zijn, een directory LDAP, een externe webservice, ... De ontwikkelaar doet er goed aan een grote onafhankelijkheid tussen deze drie entiteiten te handhaven, zodat als er één verandert, de andere twee niet of nauwelijks hoeven te veranderen. </p>
+<ul>
+  <li>De bedrijfslogica van de applicatie wordt ondergebracht in klassen die gescheiden zijn van de klasse die de vraag-antwoorddialoog regelt. Zo kan het bovenstaande blok [Logique applicative] uit de volgende elementen bestaan:
+  </li>
+</ul>
+
+<p><img src="images/10000000000007250000032054B6C323.png" width="680" height="298" style="width:17.999cm;height:7.872cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007250000032054B6C323.png" /></p>
+<p>In het blok [Logique Applicative] kunnen we een onderscheid maken tussen</p>
+<ul>
+  <li>de controllerklasse, die de toegangspoort tot de applicatie vormt,
+  </li>
+  <li>het blok [Classes métier], dat de klassen bevat die nodig zijn voor de logica van de applicatie. Deze zijn onafhankelijk van de client.
+  </li>
+  <li>het blok [Classes d&#x27;accès aux données], dat de klassen bevat die nodig zijn om de gegevens te verkrijgen die de servlet nodig heeft, vaak persistente gegevens (BD, bestanden, service WEB, ...)
+  </li>
+  <li>het blok met de pagina’s ASP, dat de weergaven van de applicatie vormt. 
+  </li>
+</ul>
+
+<p>In eenvoudige gevallen is de applicatielogica vaak teruggebracht tot twee klassen:</p>
+<ul>
+  <li>de controllerklasse die de communicatie tussen client en server verzorgt: verwerking van het verzoek, genereren van de verschillende antwoorden
+  </li>
+  <li>de businessklasse die gegevens van de controller ontvangt om te verwerken en deze vervolgens de resultaten terugstuurt. Deze businessklasse beheert vervolgens zelf de toegang tot de persistente gegevens.
+  </li>
+</ul>
+
+<p>Het specifieke karakter van webontwikkeling ligt in het schrijven van de controllerklasse en de weergavepagina’s. De business- en datatoegangsklassen zijn klassieke .NET-klassen die zowel in een webapplicatie als in een Windows-applicatie of zelfs een console-applicatie kunnen worden gebruikt. Het schrijven van deze klassen vereist een goede kennis van objectgeoriënteerd programmeren. In dit document worden ze in VB.NET geschreven; we gaan er dus vanuit dat u deze taal beheerst. Vanuit dit perspectief is het niet nodig om langer dan nodig stil te staan bij de code voor de gegevenstoegang. In vrijwel alle boeken over ASP.NET is een hoofdstuk gewijd aan ADO.NET. Het bovenstaande schema laat zien dat de toegang tot de gegevens plaatsvindt via volstrekt klassieke .NET-klassen die niet weten dat ze in een webcontext worden gebruikt. De controller, die de teamleider van de webapplicatie is, hoeft zich geen zorgen te maken over ADO.NET. Hij hoeft alleen maar te weten bij welke klasse hij de benodigde gegevens moet opvragen en hoe hij dat moet doen. Dat is alles. Het plaatsen van ADO.NET-code in de controller is niet in overeenstemming met het hierboven uitgelegde MVC-concept en dat zullen we dan ook niet doen.</p>
+<p><span id="toc69180139" name="toc69180139" class="odt-bookmark-anchor"></span>
+<span id="toc69179881" name="toc69179881" class="odt-bookmark-anchor"></span></p>
+<h2 id="32-de-hulpmiddelen">3.2. <span style="color: #4f81bd">De hulpmiddelen</span></h2>
+<p>Dit document is bedoeld voor studenten, dus we gaan werken met gratis tools die via internet kunnen worden gedownload:</p>
+<ul>
+  <li>het .NET-platform (compilers, documentatie)
+  </li>
+  <li>de ontwikkelomgeving WebMatrix, die de Cassini-webserver meebrengt
+  </li>
+  <li>verschillende SGBD (MSDE, MySQL)
+  </li>
+</ul>
+
+<p>De lezer wordt verwezen naar de bijlage &quot;Webtools&quot;, waarin wordt aangegeven waar deze verschillende tools te vinden zijn en hoe ze geïnstalleerd moeten worden. Meestal hebben we slechts drie tools nodig:</p>
+<ul>
+  <li>een teksteditor om de webapplicaties te schrijven.
+  </li>
+  <li>een ontwikkeltool VB.NET om de VB-code te schrijven wanneer deze omvangrijk is. Dit soort tools biedt doorgaans hulp bij het invoeren van code (automatische codeaanvulling) en het signaleren van syntactische fouten, hetzij tijdens het typen van de code, hetzij tijdens het compileren.
+  </li>
+  <li>een webserver om de geschreven webapplicaties te testen. In dit document wordt Cassini gebruikt. Lezers die over de server IIS beschikken, kunnen Cassini vervangen door IIS. Beide zijn compatibel met .NET. Cassini is echter beperkt tot het beantwoorden van uitsluitend lokale verzoeken (localhost), terwijl IIS verzoeken van externe computers kan beantwoorden.
+  </li>
+</ul>
+
+<p>Een uitstekende commerciële omgeving om in VB.NET te ontwikkelen is Visual Studio.NET van Microsoft. Met deze zeer uitgebreide IDE kun je allerlei soorten documenten beheren (VB.NET-code, HTML-documenten, XML, stylesheets, ...). Bij het schrijven van code biedt het de waardevolle hulp van automatische code-aanvulling. Dit gezegd zijnde, heeft deze tool, die de productiviteit van de ontwikkelaar aanzienlijk verbetert, een keerzijde: het dwingt de ontwikkelaar in een standaard ontwikkelingsmodus die weliswaar efficiënt is, maar niet altijd geschikt.</p>
+<p>Het is mogelijk om de Cassini-server buiten [WebMatrix] te gebruiken en dat zullen we vaak doen. Het uitvoerbare bestand van de server bevindt zich in &lt;WebMatrix&gt;\&lt;versie&gt;\WebServer.exe, waarbij &lt;WebMatrix&gt; de installatiemap van [WebMatrix] is en &lt;version&gt; het versienummer:</p>
+<p><img src="images/10000000000001750000011B3CCCC791.png" width="373" height="283" style="width:9.869cm;height:7.488cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001750000011B3CCCC791.png" /></p>
+<p>Laten we een DOS-venster openen en naar de map van de Cassini-server gaan:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;dir
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>...
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>29/05/2003  11:00               53 248 WebServer.exe
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>...
+</code></pre></div>
+<p>Laten we [WebServer.exe] zonder parameters starten:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver
+</code></pre></div>
+<p><img src="images/10000000000001DD000001517C46003F.png" width="477" height="337" style="width:12.621cm;height:8.916cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DD000001517C46003F.png" /></p>
+<p>Het bovenstaande venster geeft aan dat de applicatie [WebServer/Cassini] drie parameters ondersteunt:</p>
+<ul>
+  <li><b>/port</b>: poortnummer van de webservice. Dit kan willekeurig zijn. Standaard is de waarde 80
+  </li>
+  <li><b>/path</b>: het fysieke pad naar een map op de schijf
+  </li>
+  <li><b>/vpath</b>: virtuele map die aan de voorgaande fysieke map is gekoppeld.
+  </li>
+</ul>
+
+<p>We plaatsen onze voorbeelden in een bestandsstructuur met als rootmap P en met mappen chap1, chap2, ... voor de verschillende hoofdstukken van dit document. Aan deze fysieke map P koppelen we het virtuele pad V. We starten Cassini dus met de volgende DOS-opdracht:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>dos&gt; WebServer /port:80 /path:P vpath:V
+</code></pre></div>
+<p>Als we bijvoorbeeld willen dat de fysieke root van de server de map [D:\data\devel\aspnet\poly] is en de virtuele root [aspnet], dan is de DOS-opdracht om de webserver te starten: </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>dos&gt; WebServer /port:80 /path:D:\data\devel\aspnet\poly vpath:/aspnet
+</code></pre></div>
+<p>U kunt deze opdracht in een snelkoppeling plaatsen. Zodra Cassini is gestart, wordt er een pictogram in de taakbalk geplaatst. Door hierop te dubbelklikken, krijgt u toegang tot een paneel voor het starten en stoppen van de server:</p>
+<p><img src="images/10000000000001A9000000DE66B70DC8.png" width="425" height="222" style="width:11.245cm;height:5.874cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A9000000DE66B70DC8.png" /></p>
+<p>Het paneel toont de drie parameters waarmee het is gestart. Het bevat twee knoppen voor starten en stoppen, evenals een testlink naar de root van de webstructuur. We volgen deze link. Er wordt een browser geopend en de pagina URL [http://localhost/aspnet] wordt opgevraagd. We krijgen de inhoud van de map die in het bovenstaande veld [Physical Path] is aangegeven:</p>
+<p><img src="images/10000000000001AA000000B22296C0D4.png" width="426" height="178" style="width:11.271cm;height:4.71cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AA000000B22296C0D4.png" /></p>
+<p>In dit voorbeeld komt de opgevraagde URL overeen met een map en niet met een webdocument, waardoor de server de inhoud van deze map heeft weergegeven en niet een specifiek webdocument. Als er in deze map een bestand met de naam [default.aspx] staat, wordt dit weergegeven. Laten we bijvoorbeeld het volgende bestand aanmaken en dit in de hoofdmap van de webboomstructuur van Cassini plaatsen (hier d:\data\devel\aspnet\poly):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Page d&#39;entrée<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    Page d&#39;index...
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">dos</span><span class="o">&gt;</span><span class="nb">dir</span> <span class="n">d</span><span class="p">:</span>\<span class="n">data</span>\<span class="n">devel</span>\<span class="n">aspnet</span>\<span class="n">poly</span>\<span class="n">default</span><span class="o">.</span><span class="n">aspx</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="mi">23</span><span class="o">/</span><span class="mi">03</span><span class="o">/</span><span class="mi">2004</span>  <span class="mi">18</span><span class="p">:</span><span class="mi">21</span>                  <span class="mi">107</span> <span class="n">default</span><span class="o">.</span><span class="n">aspx</span>
+</code></pre></div>
+<p>Laten we nu de URL [http://localhost/aspnet] opvragen met een browser:</p>
+<p><img src="images/10000000000001930000007E3010A7C6.png" width="403" height="126" style="width:10.663cm;height:3.334cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001930000007E3010A7C6.png" /></p>
+<p>We zien dat in werkelijkheid de URL [http://localhost/aspnet/default.aspx] is weergegeven. Verderop in dit document zullen we aangeven hoe Cassini moet worden geconfigureerd met de notatie Cassini(path,vpath), waarbij [path] de naam is van de hoofdmap van de webstructuur van de server en [vpath] het bijbehorende virtuele pad. We herinneren eraan dat bij de Cassini(path,vpath)-server de URL [http://localhost/vpath/XX] overeenkomt met het fysieke pad [path\XX]. We zullen al onze documenten onder een fysieke root plaatsen die we &lt;webroot&gt; zullen noemen. Zo kunnen we het hebben over het bestand &lt;webroot&gt;\chap2\here1.aspx. Voor elke lezer zal deze root &lt;webroot&gt; een map op zijn of haar eigen computer zijn. Hier laten de schermafbeeldingen zien dat deze map vaak [d:\data\devel\aspnet\poly] is. Dit zal echter niet altijd het geval zijn, aangezien de tests op verschillende computers zijn uitgevoerd.</p>
+<p><span id="toc69180140" name="toc69180140" class="odt-bookmark-anchor"></span>
+<span id="toc69179882" name="toc69179882" class="odt-bookmark-anchor"></span></p>
+<h2 id="33-eerste-voorbeelden">3.3. <span style="color: #4f81bd">Eerste voorbeelden</span></h2>
+<p>We zullen enkele eenvoudige voorbeelden geven van dynamische webpagina’s die zijn gemaakt met VB.NET. De lezer wordt uitgenodigd om deze te testen om te controleren of zijn ontwikkelomgeving correct is geïnstalleerd. We zullen ontdekken dat er verschillende manieren zijn om een ASP.NET-pagina op te bouwen. We zullen er één kiezen voor de verdere ontwikkeling.</p>
+<p><span id="toc69180141" name="toc69180141" class="odt-bookmark-anchor"></span>
+<span id="toc69179883" name="toc69179883" class="odt-bookmark-anchor"></span></p>
+<h3 id="331-basisvoorbeeld-variant-1">3.3.1. <span style="color: #4f81bd">Basisvoorbeeld – variant 1</span></h3>
+<p><strong>Benodigde hulpmiddelen</strong>: een teksteditor, de Cassini-webserver</p>
+<p>We gaan verder met het voorbeeld uit het vorige hoofdstuk. We maken het volgende [heure1.aspx]-bestand:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>  <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>      <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Demo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>  <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>  <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>      Il est <span class="err">&lt;</span>% =Date.Now.ToString(&quot;T&quot;) %&gt;
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>  <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Deze code is HTML-code met een speciale tag &lt;% ... %&gt;. Binnen deze tag kan VB.NET-code worden geplaatst. Hier is de code</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Date.Now.ToString(&quot;T&quot;)
+</code></pre></div>
+<p>een C-tekenreeks die de huidige tijd weergeeft. De tag &lt;% ... %&gt; wordt vervolgens vervangen door deze C-tekenreeks. Als C dus de tekenreeks 18:11:01 is, wordt de regel HTML met de code VB.NET als volgt:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>      Il est 18:11:01
+</code></pre></div>
+<p>Laten we de bovenstaande code in het bestand [&lt;webroot&gt;\chap2\heure1.aspx] plaatsen. Laten we Cassini (&lt;webroot&gt;,/aspnet) starten en met een browser de pagina URL [http://localhost/aspnet/chap2/heure1.aspx] opvragen:</p>
+<p><img src="images/10000000000001E70000007A24355C20.png" width="487" height="122" style="width:12.885cm;height:3.228cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E70000007A24355C20.png" /></p>
+<p>Zodra we dit resultaat hebben verkregen, weten we dat de ontwikkelomgeving correct is geïnstalleerd. De pagina [heure1.aspx] is gecompileerd, aangezien deze VB.NET-code bevat. De compilatie ervan heeft een DLL-bestand opgeleverd dat in een systeemmap is opgeslagen en vervolgens door de Cassini-server is uitgevoerd.</p>
+<p><span id="toc69180142" name="toc69180142" class="odt-bookmark-anchor"></span>
+<span id="toc69179884" name="toc69179884" class="odt-bookmark-anchor"></span></p>
+<h3 id="332-basisvoorbeeld-variant-2">3.3.2. <span style="color: #4f81bd">Basisvoorbeeld – variant 2</span></h3>
+<p><strong>Benodigde hulpmiddelen</strong>: een teksteditor, de Cassini-webserver</p>
+<p>Het document [heure1.aspx] bevat zowel HTML-code als VB.NET-code. In zo’n eenvoudig voorbeeld levert dit geen problemen op. Als er meer code VB.NET moet worden opgenomen, is het wenselijk om de code HTML verder te scheiden van de code VB. Dit kan door de code VB te groeperen binnen een &lt;script&gt;-tag:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">     </span><span class="err">&#39;</span><span class="w"> </span><span class="nx">berekening</span><span class="w"> </span><span class="nx">van</span><span class="w"> </span><span class="nx">de</span><span class="w"> </span><span class="nx">weer</span><span class="w"> </span><span class="nx">te</span><span class="w"> </span><span class="nx">geven</span><span class="w"> </span><span class="nx">gegevens</span><span class="w"> </span><span class="nx">door</span><span class="w"> </span><span class="nx">de</span><span class="w"> </span><span class="nx">code</span><span class="w"> </span><span class="nx">HTML</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="p">...</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>....
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>&#39; weergave van de berekende waarden door het scriptgedeelte
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Het voorbeeld [heure2.aspx] illustreert deze methode:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">    </span><span class="nx">Dim</span><span class="w"> </span><span class="nx">maintenant</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="nb">String</span><span class="o">=</span><span class="nb">Date</span><span class="p">.</span><span class="nx">Now</span><span class="p">.</span><span class="nx">ToString</span><span class="p">(</span><span class="s2">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Demo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>        Il est
+<a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>        <span class="err">&lt;</span>% =maintenant %&gt;
+<a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>We plaatsen het document [heure2.aspx] in de boomstructuur [&lt;webroot&gt;\chap2\heure2.aspx] van de Cassini-webserver (&lt;webroot&gt;,/aspnet) en roepen het document op met een browser:</p>
+<p><img src="images/10000000000001F40000007715F0E4DD.png" width="500" height="119" style="width:13.229cm;height:3.149cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F40000007715F0E4DD.png" /></p>
+<p><span id="toc69180143" name="toc69180143" class="odt-bookmark-anchor"></span>
+<span id="toc69179885" name="toc69179885" class="odt-bookmark-anchor"></span></p>
+<h3 id="333-basisvoorbeeld-variant-3">3.3.3. <span style="color: #4f81bd">Basisvoorbeeld – variant 3</span></h3>
+<p><strong>Benodigde hulpmiddelen</strong>: een teksteditor, de Cassini-webserver</p>
+<p>We gaan nog een stap verder in het scheiden van de code VB en de code HTML door ze in twee afzonderlijke bestanden onder te brengen. De code HTML komt in het document [heure3.aspx] te staan en de code VB in [heure3.aspx.vb]. De inhoud van [heure3.aspx] is als volgt:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-html">
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ Page Language=&quot;vb&quot; src=&quot;heure3.aspx.vb&quot; Inherits=&quot;heure3&quot; %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;html&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;title&gt;Demo asp.net&lt;/title&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Il est</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;% =maintenant %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;/html&gt;<span style="color:#0000ff"></span></span></span>
+</code></pre></div>
+
+<p>Er zijn twee fundamentele verschillen:</p>
+<ul>
+  <li>de richtlijn [Page] met nog onbekende attributen
+  </li>
+  <li>het gebruik van de variabele [maintenant] in de code HTML, terwijl deze nergens is geïnitialiseerd
+  </li>
+</ul>
+
+<p>De richtlijn [Page] dient hier om aan te geven dat de code VB, die de pagina zal initialiseren, zich in een ander bestand bevindt. Het is het attribuut [src] dat dit aangeeft. We zullen zien dat de code VB die van een klasse is met de naam [heure3]. Op een voor de ontwikkelaar transparante manier wordt een .aspx-bestand omgezet in een klasse die afstamt van een basisklasse met de naam [Page]. In dit geval moet ons document HTML afleiden van de klasse die de gegevens definieert en berekent die het moet weergeven. Hier is dat de klasse [heure3], gedefinieerd in het bestand [heure3.aspx.vb]. Ook moet deze ouder-kindrelatie tussen het document VB [heure3.aspx.vb] en het document HTML [heure3.aspx] worden aangegeven. Het attribuut [inherits] specificeert deze koppeling. Het moet de naam aangeven van de klasse die is gedefinieerd in het bestand waarnaar het attribuut [src] verwijst.</p>
+<p>Laten we nu de code VB van de pagina bekijken:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">Public</span><span class="w"> </span><span class="n">Class</span><span class="w"> </span><span class="n">heure3</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">    </span><span class="n">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">UI</span><span class="p">.</span><span class="n">Page</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">     </span><span class="err">&#39;</span><span class="w"> </span><span class="n">te</span><span class="w"> </span><span class="n">weergeven</span><span class="w"> </span><span class="n">gegevens</span><span class="w"> </span><span class="n">van</span><span class="w"> </span><span class="n">de</span><span class="w"> </span><span class="n">webpagina</span>
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="w">    </span><span class="n">Protected</span><span class="w"> </span><span class="n">maintenant</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">String</span>
+<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>
+<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="w">    </span><span class="n">Private</span><span class="w"> </span><span class="n">Sub</span><span class="w"> </span><span class="nf">Page_Load</span><span class="p">(</span><span class="n">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Object</span><span class="p">,</span><span class="w"> </span><span class="n">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="n">Handles</span><span class="w"> </span><span class="n">MyBase</span><span class="p">.</span><span class="n">Load</span>
+<a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="w">         </span><span class="err">&#39;</span><span class="n">de</span><span class="w"> </span><span class="n">gegevens</span><span class="w"> </span><span class="n">van</span><span class="w"> </span><span class="n">de</span><span class="w"> </span><span class="n">webpagina</span><span class="w"> </span><span class="n">worden</span><span class="w"> </span><span class="n">berekend</span>
+<a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">        </span><span class="n">maintenant</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Date</span><span class="p">.</span><span class="n">Now</span><span class="p">.</span><span class="n">ToString</span><span class="p">(</span><span class="s">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">    </span><span class="n">End</span><span class="w"> </span><span class="n">Sub</span>
+<a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="n">End</span><span class="w"> </span><span class="n">Class</span>
+</code></pre></div>
+<p>Let op de volgende punten:</p>
+<ul>
+  <li>de code VB definieert een klasse [heure3] die is afgeleid van de klasse [System.Web.UI.Page]. Dit is altijd het geval, aangezien een webpagina altijd moet zijn afgeleid van [System.Web.UI.Page].
+  </li>
+  <li>De klasse declareert een beschermd (protected) attribuut [maintenant]. We weten dat een beschermd attribuut rechtstreeks toegankelijk is in afgeleide klassen. Hierdoor kan het document HTML [heure3.aspx] in zijn code toegang krijgen tot de waarde van het gegeven [maintenant].
+  </li>
+  <li>De initialisatie van het attribuut [maintenant] vindt plaats in een procedure [Page_Load]. We zullen later zien dat een object van het type [Page] door de webserver op de hoogte wordt gesteld van een aantal gebeurtenissen. De gebeurtenis [Load] vindt plaats wanneer het object [Page] en de bijbehorende componenten zijn aangemaakt. De handler voor deze gebeurtenis wordt aangeduid door de richtlijn [Handles MyBase.Load]
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="w">    </span><span class="n">Private</span><span class="w"> </span><span class="n">Sub</span><span class="w"> </span><span class="nf">XX</span><span class="p">(</span><span class="n">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Object</span><span class="p">,</span><span class="w"> </span><span class="n">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="n">Handles</span><span class="w"> </span><span class="n">MyBase</span><span class="p">.</span><span class="n">Load</span>
+</code></pre></div>
+<ul>
+  <li>De naam [XX] van de gebeurtenishandler kan willekeurig zijn. De handtekening ervan moet echter overeenkomen met de hierboven aangegeven handtekening. We zullen deze voorlopig niet toelichten. 
+  </li>
+  <li>Vaak wordt de gebeurtenishandler [Page.Load] gebruikt om de waarden te berekenen van de dynamische gegevens die de webpagina moet weergeven.
+  </li>
+</ul>
+
+<p>De documenten [heure3.spx] en [heure3.aspx.vb] worden in [&lt;webroot&gt;\chap2] geplaatst. Vervolgens wordt met een browser de URL [http://localhost/aspnet/chap2/heure3.aspx] opgevraagd bij de webserver (&lt;webroot&gt;,/aspnet):</p>
+<p><img src="images/10000000000001F100000082B4F70899.png" width="497" height="130" style="width:13.15cm;height:3.44cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F100000082B4F70899.png" /></p>
+<p><span id="toc69180144" name="toc69180144" class="odt-bookmark-anchor"></span>
+<span id="toc69179886" name="toc69179886" class="odt-bookmark-anchor"></span></p>
+<h3 id="334-basisvoorbeeld-variant-4">3.3.4. <span style="color: #4f81bd">Basisvoorbeeld - variant 4</span></h3>
+<p><strong>Benodigde hulpmiddelen</strong>: een teksteditor, de Cassini-webserver</p>
+<p>We gebruiken hetzelfde voorbeeld als hiervoor, maar we bundelen alle code opnieuw in één enkel bestand [heure4.aspx]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">     </span><span class="s1">&#39; weer te geven gegevens van de webpagina</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="s1">    Private maintenant As String</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="s1">     &#39;</span><span class="w"> </span><span class="nx">evt</span><span class="w"> </span><span class="nx">page_load</span>
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="w">    </span><span class="nx">Private</span><span class="w"> </span><span class="nx">Sub</span><span class="w"> </span><span class="nx">Page_Load</span><span class="p">(</span><span class="nx">ByVal</span><span class="w"> </span><span class="nx">sender</span><span class="w"> </span><span class="nx">As</span><span class="w"> </span><span class="nx">System</span><span class="p">.</span><span class="nb">Object</span><span class="p">,</span><span class="w"> </span><span class="nx">ByVal</span><span class="w"> </span><span class="nx">e</span><span class="w"> </span><span class="nx">As</span><span class="w"> </span><span class="nx">System</span><span class="p">.</span><span class="nx">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="nx">Handles</span><span class="w"> </span><span class="nx">MyBase</span><span class="p">.</span><span class="nx">Load</span>
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="w">         </span><span class="err">&#39;</span><span class="nx">de</span><span class="w"> </span><span class="nx">gegevens</span><span class="w"> </span><span class="nx">van</span><span class="w"> </span><span class="nx">de</span><span class="w"> </span><span class="nx">webpagina</span><span class="w"> </span><span class="nx">worden</span><span class="w"> </span><span class="nx">berekend</span>
+<a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="w">        </span><span class="nx">maintenant</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Date</span><span class="p">.</span><span class="nx">Now</span><span class="p">.</span><span class="nx">ToString</span><span class="p">(</span><span class="s2">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="w">    </span><span class="nx">End</span><span class="w"> </span><span class="nx">Sub</span>
+<a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>
+<a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Demo asp.net<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a>    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a>        Il est
+<a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a>        <span class="err">&lt;</span>% =maintenant %&gt;
+<a id="__codelineno-13-19" name="__codelineno-13-19" href="#__codelineno-13-19"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-13-20" name="__codelineno-13-20" href="#__codelineno-13-20"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>We zien hier weer de reeks uit voorbeeld 2:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="p">....</span><span class="w"> </span><span class="nx">code</span><span class="w"> </span><span class="nx">VB</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>... code HTML
+<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Deze keer is de code VB in procedures gestructureerd. We zien hier de procedure [Page_Load] uit het vorige voorbeeld terug. We willen hier laten zien dat een afzonderlijke .aspx-pagina (die niet gekoppeld is aan een VB-code in een apart bestand) impliciet wordt omgezet in een klasse die is afgeleid van [Page]. Daardoor kunnen de attributen, methoden en gebeurtenissen van deze klasse worden gebruikt. Dat is hier het geval: we gebruiken de gebeurtenis [Load] van deze klasse.</p>
+<p>De testmethode is identiek aan de voorgaande:</p>
+<p><img src="images/10000000000001F40000007B43B53408.png" width="500" height="123" style="width:13.229cm;height:3.254cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F40000007B43B53408.png" /></p>
+<p><span id="toc69180145" name="toc69180145" class="odt-bookmark-anchor"></span>
+<span id="toc69179887" name="toc69179887" class="odt-bookmark-anchor"></span></p>
+<h3 id="335-basisvoorbeeld-variant-5">3.3.5. <span style="color: #4f81bd">Basisvoorbeeld - variant 5</span></h3>
+<p><strong>Benodigde hulpmiddelen</strong>: een teksteditor, de Cassini-webserver</p>
+<p>Net als in voorbeeld 3 worden de code VB en de code HTML in twee afzonderlijke bestanden opgesplitst. De code VB wordt in [heure5.aspx.vb] geplaatst:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="n">Public</span><span class="w"> </span><span class="n">Class</span><span class="w"> </span><span class="n">heure5</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">    </span><span class="n">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">UI</span><span class="p">.</span><span class="n">Page</span>
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>
+<a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="w">     </span><span class="err">&#39;</span><span class="w"> </span><span class="n">te</span><span class="w"> </span><span class="n">weergeven</span><span class="w"> </span><span class="n">gegevens</span><span class="w"> </span><span class="n">van</span><span class="w"> </span><span class="n">de</span><span class="w"> </span><span class="n">webpagina</span>
+<a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="w">    </span><span class="n">Protected</span><span class="w"> </span><span class="n">maintenant</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">String</span>
+<a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>
+<a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="w">    </span><span class="n">Private</span><span class="w"> </span><span class="n">Sub</span><span class="w"> </span><span class="nf">Page_Load</span><span class="p">(</span><span class="n">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Object</span><span class="p">,</span><span class="w"> </span><span class="n">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="n">Handles</span><span class="w"> </span><span class="n">MyBase</span><span class="p">.</span><span class="n">Load</span>
+<a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="w">         </span><span class="err">&#39;</span><span class="n">de</span><span class="w"> </span><span class="n">gegevens</span><span class="w"> </span><span class="n">van</span><span class="w"> </span><span class="n">de</span><span class="w"> </span><span class="n">webpagina</span><span class="w"> </span><span class="n">worden</span><span class="w"> </span><span class="n">berekend</span>
+<a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="w">        </span><span class="n">maintenant</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Date</span><span class="p">.</span><span class="n">Now</span><span class="p">.</span><span class="n">ToString</span><span class="p">(</span><span class="s">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a><span class="w">    </span><span class="n">End</span><span class="w"> </span><span class="n">Sub</span>
+<a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a><span class="n">End</span><span class="w"> </span><span class="n">Class</span>
+</code></pre></div>
+<p>De code HTML is opgenomen in [heure5.aspx]:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-html">
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ Page Inherits=&quot;heure5&quot; %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;html&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;title&gt;Demo asp.net&lt;/title&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Il est</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;% =maintenant %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;/html&gt;<span style="color:#0000ff"></span></span></span>
+</code></pre></div>
+
+<p>Deze keer geeft de richtlijn [Page] niet langer de koppeling aan tussen de code HTML en de code VB. De webserver kan de code VB niet meer vinden om deze te compileren (het src-attribuut ontbreekt). Het is aan ons om deze compilatie uit te voeren. In een DOS-venster compileren we daarom de klasse VB [heure5.aspx.vb]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>dos&gt;dir
+<a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>23/03/2004  18:34                  133 heure1.aspx
+<a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>24/03/2004  09:47                  232 heure2.aspx
+<a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>24/03/2004  10:16                  183 heure3.aspx
+<a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>24/03/2004  10:16                  332 heure3.aspx.vb
+<a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>24/03/2004  14:31                  440 heure4.aspx
+<a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>24/03/2004  14:45                  332 heure5.aspx.vb
+<a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>24/03/2004  14:56                  148 heure5.aspx
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>dos&gt;vbc /r:system.dll /r:system.web.dll /t:library /out:heure5.dll heure5.aspx.vb
+<a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>Compilateur Microsoft (R) Visual Basic .NET version 7.10.3052.4
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>dos&gt;dir heure5.dll
+<a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>24/03/2004  14:51                3 072 heure5.dll
+</code></pre></div>
+<p>Hierboven bevond het uitvoerbare bestand [vbc.exe] van de compiler zich in het bestand PATH op de DOS-machine. Als dat niet het geval was geweest, had het volledige pad naar [vbc.exe] moeten worden opgegeven, dat zich bevindt in de mapstructuur van de map waarin SDK.NET is geïnstalleerd. De klassen die zijn afgeleid van [Page] hebben bronnen nodig die aanwezig zijn in DLL en [system.dll, system.web.dll]; vandaar dat hiernaar wordt verwezen via de optie /r van de compiler. De optie /t:library geeft aan dat we een DLL willen genereren. De optie /out geeft de naam aan van het te genereren bestand, in dit geval [heure5.dll]. Dit bestand bevat de klasse [heure5] die het webdocument [heure5.aspx] nodig heeft. De webserver zoekt de DLL-bestanden die hij nodig heeft echter op welbepaalde locaties. Een van die locaties is de map [bin] in de hoofdmap van zijn mappenstructuur. Deze hoofdmap is wat we &lt;webroot&gt; hebben genoemd. Voor de server IIS is dit doorgaans &lt;station&gt;:\inetpub\wwwroot, waarbij &lt;station&gt; het station is (C, D, ...) waarop IIS is geïnstalleerd. Voor de Cassini-server komt deze root overeen met de parameter /path waarmee u de server hebt gestart. Ter herinnering: deze waarde kunt u verkrijgen door te dubbelklikken op het pictogram van de server in de taakbalk:</p>
+<p><img src="images/10000000000001A9000000DC78182022.png" width="425" height="220" style="width:11.245cm;height:5.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A9000000DC78182022.png" /></p>
+<p>&lt;webroot&gt; komt overeen met het hierboven genoemde attribuut [Physical Path]. We maken dus een map &lt;webroot&gt;\bin aan en plaatsen [heure5.dll] daarin:</p>
+<p><img src="images/100000000000012D0000004E1C588EAC.png" width="301" height="78" style="width:7.964cm;height:2.064cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D0000004E1C588EAC.png" /></p>
+<p>We zijn klaar. We vragen de URL [http://localhost/aspnet/chap2/heure5.aspx] op bij de Cassini-server (&lt;webroot&gt;,/aspnet):</p>
+<p><img src="images/10000000000001EB0000007E32B2E5BB.png" width="491" height="126" style="width:12.991cm;height:3.334cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB0000007E32B2E5BB.png" /></p>
+<p><span id="toc69180146" name="toc69180146" class="odt-bookmark-anchor"></span>
+<span id="toc69179888" name="toc69179888" class="odt-bookmark-anchor"></span></p>
+<h3 id="336-basisvoorbeeld-variant-6">3.3.6. <span style="color: #4f81bd">Basisvoorbeeld - variant 6</span></h3>
+<p><strong>Benodigde hulpmiddelen</strong>: een teksteditor, de Cassini-webserver</p>
+<p>We hebben tot nu toe laten zien dat een dynamische webapplicatie uit twee componenten bestaat:</p>
+<ol>
+  <li>VB-code om de dynamische delen van de pagina te berekenen
+  </li>
+  <li>HTML-code, die soms VB-code bevat voor de weergave van deze waarden op de pagina. Dit deel vertegenwoordigt het antwoord dat naar de webclient wordt verzonden.
+  </li>
+</ol>
+
+<p>Component 1 wordt de <strong>controllercomponent</strong> van de pagina genoemd en onderdeel 2 de <strong>presentatiecomponent</strong>. De <strong>presentatiecomponent</strong> moet zo min mogelijk VB-code bevatten, of zelfs helemaal geen VB-code. We zullen zien dat dit mogelijk is. Hier laten we een voorbeeld zien waarin er slechts één controller is en geen presentatiecomponent. Het is de controller die zelf het antwoord aan de client genereert, zonder hulp van de presentatiecomponent.</p>
+<p>De presentatiecode ziet er dan als volgt uit:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a> &lt;%@ Page src=&quot;heure6.aspx.vb&quot; Language=&quot;vb&quot; AutoEventWireup=&quot;false&quot; Inherits=&quot;heure6&quot; %&gt;
+</code></pre></div>
+<p>We zien dat er geen HTML-code meer in staat. Het antwoord wordt rechtstreeks in de controller opgesteld:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>Public Class heure6
+<a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>    Inherits System.Web.UI.Page
+<a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>
+<a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>    Private Sub Page_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
+<a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>         &#39; het antwoord wordt opgesteld
+<a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>        Dim HTML As String
+<a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>        HTML = &quot;<span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;&lt;</span><span class="nt">head</span><span class="p">&gt;&lt;</span><span class="nt">title</span><span class="p">&gt;</span>heure6<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;&lt;/</span><span class="nt">head</span><span class="p">&gt;&lt;</span><span class="nt">body</span><span class="p">&gt;</span>Il est &quot;
+<a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a>        HTML += Date.Now.ToString(&quot;T&quot;)
+<a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a>        HTML += &quot;<span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>&quot;
+<a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a>         &#39; het wordt verzonden
+<a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a>        Response.Write(HTML)
+<a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a>    End Sub
+<a id="__codelineno-20-13" name="__codelineno-20-13" href="#__codelineno-20-13"></a>End Class
+</code></pre></div>
+<p>De controller genereert hier het volledige antwoord in plaats van alleen de dynamische delen ervan. Bovendien verstuurt hij het. Dit gebeurt via de eigenschap [Response] van het type [HttpResponse] van de klasse [Page]. Dit is een object dat het antwoord van de server aan de client vertegenwoordigt. De klasse [HttpResponse] beschikt over een methode [Write] om naar de stream HTML te schrijven, die vervolgens naar de client wordt verzonden. Hier plaatsen we de volledige stream HTML die verzonden moet worden in de variabele [HTML] en sturen we deze naar de client via [Response.Write(HTML)].</p>
+<p>We vragen de URL [http://localhost/aspnet/chap2/heure6.aspx] op bij de Cassini-server (&lt;webroot&gt;,/aspnet):</p>
+<p><img src="images/100000000000022B000000A4C9F8B55B.png" width="555" height="164" style="width:14.684cm;height:4.339cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022B000000A4C9F8B55B.png" /></p>
+<p><span id="toc69180147" name="toc69180147" class="odt-bookmark-anchor"></span>
+<span id="toc69179889" name="toc69179889" class="odt-bookmark-anchor"></span></p>
+<h3 id="337-conclusie">3.3.7. <span style="color: #4f81bd">Conclusie</span></h3>
+<p>Vervolgens zullen we methode 3 gebruiken, waarbij de code VB en de code HTML van een dynamisch webdocument in twee afzonderlijke bestanden worden geplaatst. Deze methode heeft als voordeel dat een webpagina in twee componenten wordt opgesplitst:</p>
+<ol>
+  <li>een <b>controller</b>component die uitsluitend bestaat uit de code VB voor het berekenen van de dynamische delen van de pagina
+  </li>
+  <li>een <b>presentatiecomponent, </b>die het antwoord is dat naar de klant wordt verzonden. Deze bestaat uit HTML-code, die soms VB-code bevat voor de weergave van de dynamische waarden. We streven er altijd naar om zo min mogelijk VB-code in het presentatiegedeelte te hebben; het ideaal is om er helemaal geen te hebben.
+  </li>
+</ol>
+
+<p>Zoals uit methode 5 is gebleken, kan de controller onafhankelijk van de webapplicatie worden gecompileerd. Dit heeft als voordeel dat men zich uitsluitend op de code kan concentreren en bij elke compilatie een overzicht krijgt van alle fouten. Zodra de controller is gecompileerd, kan de webapplicatie worden getest. Zonder voorafgaande compilatie voert de webserver de compilatie uit, waarna de fouten één voor één worden gemeld. Dit kan als omslachtig worden ervaren.</p>
+<p>Voor de volgende voorbeelden volstaan de volgende hulpmiddelen:</p>
+<ul>
+  <li>een teksteditor om de documenten HTML en VB van de applicatie te maken wanneer deze eenvoudig zijn
+  </li>
+  <li>een ontwikkeltool zoals IDE of .NET om de klassen VB.NET te genereren, zodat u kunt profiteren van de ondersteuning die dit soort tools bieden bij het schrijven van code. Een voorbeeld van zo&#x27;n tool is <b>CSharpDevelop </b>(http://www.icsharpcode.net). Een voorbeeld van het gebruik wordt getoond in de bijlage [Les outils du développement web].
+  </li>
+  <li>de tool <b>WebMatrix </b>om de presentatiepagina’s van de applicatie te bouwen (zie bijlage [Les outils du développement web]).
+  </li>
+  <li><b>de</b> Cassini-server
+  </li>
+</ul>
+
+<p>Al deze tools zijn gratis.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Deze cursus-tutorial, geschreven door <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld volgens de voorwaarden van de
+        <em>Creative Commons-licentie Naamsvermelding – Geen commercieel gebruik –
+        Gelijk delen 3.0 ongewijzigd</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
